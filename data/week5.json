@@ -1,0 +1,626 @@
+{
+  "weekN": "5",
+  "weekStart": "2026-11-09",
+  "articleEn": "The AI Boom Is Driving Up Inflation: Who Will Pay for It?",
+  "articleCn": "AI 熱潮正在推高通脹：誰將為此買單？",
+  "days": [
+    {
+      "day": 1,
+      "topic_en": "The AI Boom Meets the Fed — One Tool for Inflation",
+      "topic_cn": "AI 熱潮撞上聯準會 — 對付通脹只有一種工具",
+      "sentences": [
+        {
+          "text": "AI companies spending hundreds of billions of dollars to build out the infrastructure of artificial intelligence are driving up inflation.",
+          "keywords": [
+            {
+              "kw": "build out",
+              "def": "to construct and expand something on a large scale"
+            },
+            {
+              "kw": "drive up",
+              "def": "to force something, like prices, to increase"
+            }
+          ]
+        },
+        {
+          "text": "The Fed's fix for that inflation is going to hurt everybody but those companies.",
+          "keywords": [
+            {
+              "kw": "fix",
+              "def": "a solution to a problem"
+            },
+            {
+              "kw": "hurt",
+              "def": "to have a harmful effect on someone"
+            }
+          ]
+        },
+        {
+          "text": "The Federal Reserve has one main tool: interest rates, which it raises to fight inflation.",
+          "keywords": [
+            {
+              "kw": "the Federal Reserve",
+              "def": "the central bank of the United States"
+            },
+            {
+              "kw": "interest rates",
+              "def": "the cost of borrowing money, set as a percentage"
+            }
+          ]
+        },
+        {
+          "text": "Now, that falls on everybody's head.",
+          "keywords": [
+            {
+              "kw": "fall on someone's head",
+              "def": "to become a burden that someone must carry"
+            }
+          ]
+        },
+        {
+          "text": "The plan for inflation is everywhere and always to raise interest rates.",
+          "keywords": [
+            {
+              "kw": "everywhere and always",
+              "def": "in all cases without exception"
+            },
+            {
+              "kw": "raise",
+              "def": "to increase something"
+            }
+          ]
+        },
+        {
+          "text": "The question is how far, at what pace, and how long rates stay high.",
+          "keywords": [
+            {
+              "kw": "at what pace",
+              "def": "how quickly something happens"
+            },
+            {
+              "kw": "stay high",
+              "def": "to remain at an elevated level"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "build out",
+          "pos": "phrase",
+          "def": "to construct and expand infrastructure on a large scale"
+        },
+        {
+          "word": "drive up",
+          "pos": "phrase",
+          "def": "to force prices or levels to increase"
+        },
+        {
+          "word": "interest rate",
+          "pos": "n.",
+          "def": "the percentage cost of borrowing money"
+        },
+        {
+          "word": "borrowing costs",
+          "pos": "n.",
+          "def": "the total expense of taking loans, mainly interest"
+        },
+        {
+          "word": "inflation",
+          "pos": "n.",
+          "def": "a general rise in prices over time"
+        }
+      ],
+      "speaking": [
+        {
+          "en": "Have you noticed prices going up recently in your daily life? Where do you feel it most?",
+          "cn": "你最近有注意到日常生活中物價上漲嗎？在哪裡感受最明顯？"
+        },
+        {
+          "en": "Do you think AI companies spending hundreds of billions is good or bad for the economy? Why?",
+          "cn": "你認為 AI 公司花費數千億對經濟是好是壞？為什麼？"
+        },
+        {
+          "en": "What do you know about how a central bank fights inflation?",
+          "cn": "你對中央銀行如何對抗通脹了解多少？"
+        },
+        {
+          "en": "If interest rates went up in Taiwan, how would it affect you personally?",
+          "cn": "如果台灣升息，會如何影響你個人？"
+        },
+        {
+          "en": "Is it fair that everyone pays for inflation caused by a few big companies? Why or why not?",
+          "cn": "由少數大公司造成的通脹卻讓所有人買單，這公平嗎？為什麼？"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "topic_en": "Everyone Pays — Loans, Mortgages, and the Dilemma",
+      "topic_cn": "人人買單 — 貸款、房貸與兩難",
+      "sentences": [
+        {
+          "text": "It doesn't matter if you're a big company issuing a bond, or a regular person taking out a car loan, a credit card loan, or a home mortgage.",
+          "keywords": [
+            {
+              "kw": "take out a loan",
+              "def": "to borrow money officially from a bank"
+            },
+            {
+              "kw": "mortgage",
+              "def": "a loan used to buy a house"
+            }
+          ]
+        },
+        {
+          "text": "Life will get more expensive.",
+          "keywords": [
+            {
+              "kw": "get more expensive",
+              "def": "to cost more than before"
+            }
+          ]
+        },
+        {
+          "text": "You'll have to pay more to finance the things you buy with debt.",
+          "keywords": [
+            {
+              "kw": "finance",
+              "def": "to pay for something using borrowed money"
+            },
+            {
+              "kw": "debt",
+              "def": "money that you owe"
+            }
+          ]
+        },
+        {
+          "text": "And that tends to slow down demand and cool the economy.",
+          "keywords": [
+            {
+              "kw": "slow down demand",
+              "def": "to reduce how much people want to buy"
+            },
+            {
+              "kw": "cool the economy",
+              "def": "to make economic activity less intense"
+            }
+          ]
+        },
+        {
+          "text": "The dilemma here is that the hyperscalers don't seem to really care how much things cost.",
+          "keywords": [
+            {
+              "kw": "dilemma",
+              "def": "a difficult situation with no easy choice"
+            },
+            {
+              "kw": "hyperscaler",
+              "def": "a giant tech company running massive data centers"
+            }
+          ]
+        },
+        {
+          "text": "So if interest rates go up and they have to pay a little more to issue debt, they're not going to be so influenced.",
+          "keywords": [
+            {
+              "kw": "issue debt",
+              "def": "to borrow money by selling bonds"
+            },
+            {
+              "kw": "influenced",
+              "def": "affected or changed by something"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "take out a loan",
+          "pos": "phrase",
+          "def": "to borrow money officially from a bank"
+        },
+        {
+          "word": "mortgage",
+          "pos": "n.",
+          "def": "a long-term loan used to buy a home"
+        },
+        {
+          "word": "finance",
+          "pos": "v.",
+          "def": "to pay for something using borrowed money"
+        },
+        {
+          "word": "dilemma",
+          "pos": "n.",
+          "def": "a situation where every choice has a downside"
+        },
+        {
+          "word": "hyperscaler",
+          "pos": "n.",
+          "def": "a giant tech company operating massive data centers"
+        }
+      ],
+      "speaking": [
+        {
+          "en": "Have you or your family ever taken out a loan or a mortgage? What was it for?",
+          "cn": "你或你的家人曾經貸款或辦房貸嗎？是為了什麼？"
+        },
+        {
+          "en": "When borrowing gets more expensive, what do people usually stop buying first?",
+          "cn": "當借錢變貴時，人們通常會先停止購買什麼？"
+        },
+        {
+          "en": "Why do you think higher interest rates barely affect giant tech companies?",
+          "cn": "你認為為什麼升息幾乎影響不了科技巨頭？"
+        },
+        {
+          "en": "What is the difference between how a regular person and a hyperscaler reacts to higher rates?",
+          "cn": "一般人和超大規模企業面對升息的反應有什麼不同？"
+        },
+        {
+          "en": "If life gets more expensive next year, what would you cut from your spending?",
+          "cn": "如果明年生活變得更貴，你會削減哪些開支？"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "topic_en": "Cost Is No Object — The Hyperscalers' Mindset",
+      "topic_cn": "不計成本 — 超大規模企業的心態",
+      "sentences": [
+        {
+          "text": "The Fed's not going to get much bang for the buck when it raises interest rates.",
+          "keywords": [
+            {
+              "kw": "bang for the buck",
+              "def": "value or effect received for the money or effort spent"
+            }
+          ]
+        },
+        {
+          "text": "The artificial intelligence industry doesn't really care about financing costs.",
+          "keywords": [
+            {
+              "kw": "financing costs",
+              "def": "the expense of borrowing money for projects"
+            }
+          ]
+        },
+        {
+          "text": "The returns are so profound, so important, and so transformational.",
+          "keywords": [
+            {
+              "kw": "returns",
+              "def": "profits made from an investment"
+            },
+            {
+              "kw": "profound",
+              "def": "very great or deep in effect"
+            }
+          ]
+        },
+        {
+          "text": "They are spending like cost is no object.",
+          "keywords": [
+            {
+              "kw": "cost is no object",
+              "def": "price does not matter at all when deciding"
+            }
+          ]
+        },
+        {
+          "text": "And so far, that hasn't caught up with them.",
+          "keywords": [
+            {
+              "kw": "catch up with",
+              "def": "to finally cause consequences for someone"
+            }
+          ]
+        },
+        {
+          "text": "They just want to get things built.",
+          "keywords": [
+            {
+              "kw": "get things built",
+              "def": "to complete construction quickly"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "bang for the buck",
+          "pos": "phrase",
+          "def": "value or effect gained for the money spent"
+        },
+        {
+          "word": "issue debt",
+          "pos": "phrase",
+          "def": "to borrow money by selling bonds to investors"
+        },
+        {
+          "word": "transformational",
+          "pos": "adj.",
+          "def": "causing major, fundamental change"
+        },
+        {
+          "word": "cost is no object",
+          "pos": "phrase",
+          "def": "price is not a concern when making a decision"
+        },
+        {
+          "word": "catch up with",
+          "pos": "phrase",
+          "def": "to finally bring consequences to someone"
+        }
+      ],
+      "speaking": [
+        {
+          "en": "Have you ever bought something as if cost was no object? What was it?",
+          "cn": "你曾經不計成本買過什麼東西嗎？是什麼？"
+        },
+        {
+          "en": "Do you believe AI returns will really be 'transformational'? Why or why not?",
+          "cn": "你相信 AI 的回報真的會是「變革性的」嗎？為什麼？"
+        },
+        {
+          "en": "What happens to a company when reckless spending finally catches up with it?",
+          "cn": "當魯莽的支出終於產生後果時，一家公司會發生什麼事？"
+        },
+        {
+          "en": "In your own spending, how do you decide if something gives you good bang for the buck?",
+          "cn": "在你自己的消費中，你如何判斷某樣東西划不划算？"
+        },
+        {
+          "en": "Should governments limit how much tech giants can spend on data centers? Why or why not?",
+          "cn": "政府應該限制科技巨頭在資料中心上的支出嗎？為什麼？"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "topic_en": "Wildcards — Oil, Tariffs, and the Next Shoe to Drop",
+      "topic_cn": "變數 — 油價、關稅與下一隻待落的鞋",
+      "sentences": [
+        {
+          "text": "You remember, things could break their way.",
+          "keywords": [
+            {
+              "kw": "break someone's way",
+              "def": "to turn out favorably for someone"
+            }
+          ]
+        },
+        {
+          "text": "You could get a resolution to the war with Iran that brings down global oil prices.",
+          "keywords": [
+            {
+              "kw": "resolution",
+              "def": "a formal ending or settlement of a conflict"
+            },
+            {
+              "kw": "bring down",
+              "def": "to cause something to decrease"
+            }
+          ]
+        },
+        {
+          "text": "That would certainly help.",
+          "keywords": [
+            {
+              "kw": "certainly",
+              "def": "without any doubt"
+            }
+          ]
+        },
+        {
+          "text": "We don't know what the Trump administration has in mind for future tariff plans.",
+          "keywords": [
+            {
+              "kw": "have in mind",
+              "def": "to be planning or intending something"
+            },
+            {
+              "kw": "tariff",
+              "def": "a tax on imported goods"
+            }
+          ]
+        },
+        {
+          "text": "That's a big shoe left to drop.",
+          "keywords": [
+            {
+              "kw": "the other shoe to drop",
+              "def": "an expected event, usually bad, that hasn't happened yet"
+            }
+          ]
+        },
+        {
+          "text": "In this case, it may not be the sole cause, but it's now acknowledged broadly as a cause of higher inflation.",
+          "keywords": [
+            {
+              "kw": "sole",
+              "def": "only; single"
+            },
+            {
+              "kw": "acknowledged",
+              "def": "accepted or admitted as true"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "things break your way",
+          "pos": "phrase",
+          "def": "events turn out favorably for you"
+        },
+        {
+          "word": "resolution",
+          "pos": "n.",
+          "def": "a formal settlement or ending of a conflict"
+        },
+        {
+          "word": "tariff",
+          "pos": "n.",
+          "def": "a tax charged on imported goods"
+        },
+        {
+          "word": "the other shoe to drop",
+          "pos": "phrase",
+          "def": "an expected, usually bad, event yet to happen"
+        },
+        {
+          "word": "moderate",
+          "pos": "v.",
+          "def": "to become or make less extreme"
+        }
+      ],
+      "speaking": [
+        {
+          "en": "What 'wildcards' could change your own plans in the next year?",
+          "cn": "未來一年有哪些「變數」可能改變你的計畫？"
+        },
+        {
+          "en": "How do global oil prices affect life in Taiwan?",
+          "cn": "全球油價如何影響台灣的生活？"
+        },
+        {
+          "en": "Do you think tariffs protect local industries or just make things more expensive?",
+          "cn": "你認為關稅是保護本地產業，還是只會讓東西變貴？"
+        },
+        {
+          "en": "Have you ever waited for 'the other shoe to drop' in your life or work? What happened?",
+          "cn": "你在生活或工作中曾經等待「另一隻鞋落地」嗎？後來發生了什麼？"
+        },
+        {
+          "en": "If you had to predict one surprise for the world economy next year, what would it be?",
+          "cn": "如果要你預測明年世界經濟的一個意外，你會預測什麼？"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "topic_en": "A Profound Net Positive? — Warsh's Verdict",
+      "topic_cn": "深遠的淨利多？— 沃許的評斷",
+      "sentences": [
+        {
+          "text": "Warsh doesn't like to talk about the future too much.",
+          "keywords": [
+            {
+              "kw": "talk about the future",
+              "def": "to make predictions about what will happen"
+            }
+          ]
+        },
+        {
+          "text": "He thinks AI is a net positive, a profound net positive, over the horizon.",
+          "keywords": [
+            {
+              "kw": "net positive",
+              "def": "an overall benefit after counting all costs"
+            },
+            {
+              "kw": "over the horizon",
+              "def": "in the future, not yet visible"
+            }
+          ]
+        },
+        {
+          "text": "He says somewhere out in the future.",
+          "keywords": [
+            {
+              "kw": "somewhere out in the future",
+              "def": "at an unknown later time"
+            }
+          ]
+        },
+        {
+          "text": "In the meantime, he's acknowledged it is a shock to demand, a shock to prices.",
+          "keywords": [
+            {
+              "kw": "in the meantime",
+              "def": "during the period before something happens"
+            },
+            {
+              "kw": "shock",
+              "def": "a sudden strong disturbance to a system"
+            }
+          ]
+        },
+        {
+          "text": "But in the meantime, inflation is high.",
+          "keywords": [
+            {
+              "kw": "inflation is high",
+              "def": "prices are rising quickly"
+            }
+          ]
+        },
+        {
+          "text": "The Fed's interest rate tool is going to land on everybody's head, except arguably the hyperscalers.",
+          "keywords": [
+            {
+              "kw": "land on someone's head",
+              "def": "to become someone's burden"
+            },
+            {
+              "kw": "arguably",
+              "def": "it can reasonably be claimed that"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "net positive",
+          "pos": "n.",
+          "def": "an overall benefit after subtracting all costs"
+        },
+        {
+          "word": "over the horizon",
+          "pos": "phrase",
+          "def": "in the future, not yet visible or arrived"
+        },
+        {
+          "word": "acknowledge",
+          "pos": "v.",
+          "def": "to accept or admit that something is true"
+        },
+        {
+          "word": "sole",
+          "pos": "adj.",
+          "def": "only; being the single one"
+        },
+        {
+          "word": "shock",
+          "pos": "n.",
+          "def": "a sudden strong disturbance to a system"
+        }
+      ],
+      "speaking": [
+        {
+          "en": "Do you agree that AI will be a 'profound net positive' in the long run? Why or why not?",
+          "cn": "你同意 AI 長期來看會是「深遠的淨利多」嗎？為什麼？"
+        },
+        {
+          "en": "Is it acceptable to suffer high inflation now for benefits 'over the horizon'?",
+          "cn": "為了「地平線之外」的好處而忍受現在的高通脹，可以接受嗎？"
+        },
+        {
+          "en": "Who do you think should pay the cost of the AI boom — companies, governments, or consumers?",
+          "cn": "你認為 AI 熱潮的成本該由誰承擔——企業、政府還是消費者？"
+        },
+        {
+          "en": "How has AI already been a 'shock' to your own work or industry?",
+          "cn": "AI 對你自己的工作或產業已經造成什麼「衝擊」？"
+        },
+        {
+          "en": "After studying this article all week, what is your biggest takeaway about who will pay for the AI boom?",
+          "cn": "學完這篇文章一週後，關於「誰將為 AI 熱潮買單」你最大的收穫是什麼？"
+        }
+      ]
+    }
+  ]
+}
