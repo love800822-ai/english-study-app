@@ -1,0 +1,678 @@
+{
+  "weekN": "6",
+  "weekStart": "2026-12-21",
+  "articleEn": "Is It Getting Harder to Feel Happy?",
+  "articleCn": "你是否越來越難感到快樂？",
+  "days": [
+    {
+      "day": 1,
+      "topic_en": "A Free Evening That Falls Flat",
+      "topic_cn": "終於有空了，怎麼卻開心不起來？",
+      "sentences": [
+        {
+          "text": "You finally get the free evening you have been waiting for all week.",
+          "keywords": [
+            {
+              "kw": "free evening",
+              "def": "an evening with no plans or duties"
+            },
+            {
+              "kw": "wait for",
+              "def": "to look forward to something happening"
+            }
+          ]
+        },
+        {
+          "text": "Your work is finished, nobody needs anything from you, and you have hours of uninterrupted time.",
+          "keywords": [
+            {
+              "kw": "uninterrupted",
+              "def": "continuing without a break"
+            },
+            {
+              "kw": "hours of",
+              "def": "a long stretch of time"
+            }
+          ]
+        },
+        {
+          "text": "You order the food you were craving, sit down to watch a show, or open a game you used to love.",
+          "keywords": [
+            {
+              "kw": "crave",
+              "def": "to want something very strongly"
+            },
+            {
+              "kw": "used to",
+              "def": "describes a past habit or feeling that has changed"
+            }
+          ]
+        },
+        {
+          "text": "10 minutes in, you realize you feel nothing.",
+          "keywords": [
+            {
+              "kw": "10 minutes in",
+              "def": "ten minutes after something starts"
+            },
+            {
+              "kw": "realize",
+              "def": "to suddenly understand something"
+            }
+          ]
+        },
+        {
+          "text": "You close the app, scroll your phone for 3 minutes, stare at the wall, and wonder why the things that used to make you feel alive barely register anymore.",
+          "keywords": [
+            {
+              "kw": "feel alive",
+              "def": "to feel excited and full of energy"
+            },
+            {
+              "kw": "barely register",
+              "def": "to have almost no noticeable effect"
+            }
+          ]
+        },
+        {
+          "text": "You wonder if you have become ungrateful, lazy, or permanently burned out.",
+          "keywords": [
+            {
+              "kw": "ungrateful",
+              "def": "not appreciating what you have"
+            },
+            {
+              "kw": "burned out",
+              "def": "exhausted after too much stress for too long"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "uninterrupted",
+          "pos": "adj.",
+          "def": "lasting without anyone or anything disturbing you"
+        },
+        {
+          "word": "crave",
+          "pos": "v.",
+          "def": "to have a strong desire for something, especially food"
+        },
+        {
+          "word": "barely",
+          "pos": "adv.",
+          "def": "only just, or almost not at all"
+        },
+        {
+          "word": "register",
+          "pos": "v.",
+          "def": "to be noticed or have an effect on someone"
+        },
+        {
+          "word": "burned out",
+          "pos": "adj.",
+          "def": "too tired to keep going after a long period of pressure"
+        }
+      ],
+      "speaking": [
+        {
+          "en": "If you had tonight all to yourself, what would you do first?",
+          "cn": "如果今晚的時間全都屬於你，你最想先做什麼？"
+        },
+        {
+          "en": "What food do you usually crave after a long day?",
+          "cn": "忙了一整天後，你通常最想吃什麼？"
+        },
+        {
+          "en": "Tell me about a show or game you used to love. What changed?",
+          "cn": "聊聊你以前很喜歡的節目或遊戲。後來有什麼改變？"
+        },
+        {
+          "en": "When was the last time you looked forward to something but felt bored ten minutes in?",
+          "cn": "上一次你很期待某件事，開始十分鐘後卻覺得無聊，是什麼時候？"
+        },
+        {
+          "en": "What would you say to a friend who feels guilty for not enjoying a night off?",
+          "cn": "如果朋友因為難得休息卻開心不起來而感到內疚，你會跟他說什麼？"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "topic_en": "Why the First Time Feels Different",
+      "topic_cn": "為什麼第一次總是特別令人興奮？",
+      "sentences": [
+        {
+          "text": "To understand why nothing feels exciting anymore, we have to unlearn a popular myth.",
+          "keywords": [
+            {
+              "kw": "unlearn",
+              "def": "to let go of an idea you once accepted"
+            },
+            {
+              "kw": "popular myth",
+              "def": "a common belief that is mistaken"
+            }
+          ]
+        },
+        {
+          "text": "The first time something great happens, the gap between expectation and reality is huge, so dopamine spikes hard.",
+          "keywords": [
+            {
+              "kw": "the gap between",
+              "def": "the difference between two things"
+            },
+            {
+              "kw": "spike",
+              "def": "to rise sharply in a short time"
+            }
+          ]
+        },
+        {
+          "text": "By the 10th time, your brain predicts the reward, and the spike drops towards zero.",
+          "keywords": [
+            {
+              "kw": "predict",
+              "def": "to say or sense what will happen next"
+            },
+            {
+              "kw": "reward",
+              "def": "something pleasant you get from an experience"
+            }
+          ]
+        },
+        {
+          "text": "Psychologists Philip Brickman and Donald Campbell called this the hedonic treadmill.",
+          "keywords": [
+            {
+              "kw": "hedonic",
+              "def": "related to pleasure"
+            },
+            {
+              "kw": "hedonic treadmill",
+              "def": "the tendency to get used to improvements and want more"
+            }
+          ]
+        },
+        {
+          "text": "As you adapt to constant comfort, pleasure decays while your expectations rise, raising the bar you must clear just to feel normal.",
+          "keywords": [
+            {
+              "kw": "adapt to",
+              "def": "to get used to a new situation"
+            },
+            {
+              "kw": "raise the bar",
+              "def": "to set a higher standard"
+            }
+          ]
+        },
+        {
+          "text": "When you repeat effortless stimulation over and over, the initial pleasure fades while the opposing crash gets deeper and lasts longer.",
+          "keywords": [
+            {
+              "kw": "effortless",
+              "def": "requiring very little work"
+            },
+            {
+              "kw": "fade",
+              "def": "to gradually become weaker"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "unlearn",
+          "pos": "v.",
+          "def": "to stop thinking in a way you once learned"
+        },
+        {
+          "word": "expectation",
+          "pos": "n.",
+          "def": "a belief about what is likely to happen"
+        },
+        {
+          "word": "spike",
+          "pos": "v.",
+          "def": "to increase suddenly and steeply"
+        },
+        {
+          "word": "adapt",
+          "pos": "v.",
+          "def": "to change as you get used to new conditions"
+        },
+        {
+          "word": "fade",
+          "pos": "v.",
+          "def": "to slowly lose strength or intensity"
+        }
+      ],
+      "speaking": [
+        {
+          "en": "What was the last thing that turned out better than you expected?",
+          "cn": "最近有什麼事比你預期的還要好？"
+        },
+        {
+          "en": "Think of a place you love. How did your first visit compare with your most recent one?",
+          "cn": "想一個你喜歡的地方。第一次去和最近一次去，感覺有什麼不同？"
+        },
+        {
+          "en": "What is one little luxury you have gotten used to?",
+          "cn": "有什麼小小的享受，是你現在已經習以為常的？"
+        },
+        {
+          "en": "Has a great experience ever raised the bar for you? What do you expect now?",
+          "cn": "有沒有哪次很棒的體驗讓你的標準變高？現在你會期待什麼？"
+        },
+        {
+          "en": "How would you explain the hedonic treadmill to a friend using an example from your life?",
+          "cn": "你會怎麼用生活中的例子，向朋友解釋「享樂跑步機」這個概念？"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "topic_en": "Two Screens and the Thrill of the Chase",
+      "topic_cn": "一心多用，還有等待時的興奮感",
+      "sentences": [
+        {
+          "text": "First, single channel life feels unbearably slow.",
+          "keywords": [
+            {
+              "kw": "single channel",
+              "def": "focused on one thing at a time"
+            },
+            {
+              "kw": "unbearably",
+              "def": "so much that it is hard to stand"
+            }
+          ]
+        },
+        {
+          "text": "Eating a meal in silence feels restless.",
+          "keywords": [
+            {
+              "kw": "in silence",
+              "def": "without talking or other sounds"
+            },
+            {
+              "kw": "restless",
+              "def": "unable to relax or sit still"
+            }
+          ]
+        },
+        {
+          "text": "So, you scroll on a second screen.",
+          "keywords": [
+            {
+              "kw": "scroll",
+              "def": "to move through content on a screen"
+            },
+            {
+              "kw": "second screen",
+              "def": "another device used while watching something"
+            }
+          ]
+        },
+        {
+          "text": "Because a single stream of reality no longer generates enough signal to hold your attention, you stack multiple inputs together just to feel stimulated.",
+          "keywords": [
+            {
+              "kw": "hold your attention",
+              "def": "to keep you interested"
+            },
+            {
+              "kw": "stack",
+              "def": "to put several things together at the same time"
+            }
+          ]
+        },
+        {
+          "text": "Planning a trip or tracking a package gives you a brief spark.",
+          "keywords": [
+            {
+              "kw": "track a package",
+              "def": "to check where a delivery is"
+            },
+            {
+              "kw": "a brief spark",
+              "def": "a short burst of excitement"
+            }
+          ]
+        },
+        {
+          "text": "Yet, the moment the weekend starts or the box arrives, the excitement evaporates on impact.",
+          "keywords": [
+            {
+              "kw": "the moment",
+              "def": "as soon as"
+            },
+            {
+              "kw": "evaporate",
+              "def": "to disappear suddenly, like water turning into vapor"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "unbearably",
+          "pos": "adv.",
+          "def": "to a degree that feels very hard to tolerate"
+        },
+        {
+          "word": "restless",
+          "pos": "adj.",
+          "def": "unable to settle down or feel calm"
+        },
+        {
+          "word": "stimulated",
+          "pos": "adj.",
+          "def": "feeling interested or mentally active"
+        },
+        {
+          "word": "spark",
+          "pos": "n.",
+          "def": "a small, sudden feeling of energy or interest"
+        },
+        {
+          "word": "evaporate",
+          "pos": "v.",
+          "def": "to disappear quickly, especially a feeling or a hope"
+        }
+      ],
+      "speaking": [
+        {
+          "en": "What do you usually do while eating alone?",
+          "cn": "你一個人吃飯時，通常還會做些什麼？"
+        },
+        {
+          "en": "When do you reach for your phone during a movie?",
+          "cn": "看電影時，你通常會在什麼情況下拿起手機？"
+        },
+        {
+          "en": "What can hold your attention for an hour without a second screen?",
+          "cn": "有什麼事能讓你專心一小時，完全不需要看另一個螢幕？"
+        },
+        {
+          "en": "Which part of a trip excites you more, planning it or being there? Why?",
+          "cn": "規劃旅行和實際到當地，哪個階段讓你更興奮？為什麼？"
+        },
+        {
+          "en": "Have you ever tracked a package for days and then barely used what you bought? What happened?",
+          "cn": "你有沒有追蹤包裹好幾天，收到後卻幾乎沒用？當時是怎麼回事？"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "topic_en": "Why Small Tasks Feel So Heavy",
+      "topic_cn": "小事怎麼這麼累？滑手機真的有休息到嗎？",
+      "sentences": [
+        {
+          "text": "Third, small tasks carry the weight of mountains.",
+          "keywords": [
+            {
+              "kw": "carry the weight of",
+              "def": "to feel as heavy or difficult as something"
+            },
+            {
+              "kw": "mountains",
+              "def": "an image for something that feels huge"
+            }
+          ]
+        },
+        {
+          "text": "Replying to a message, cleaning your desk, or starting a project feels like wading through wet cement because your drive was spent on cheap spikes earlier in the day.",
+          "keywords": [
+            {
+              "kw": "wade through",
+              "def": "to move slowly through something thick or difficult"
+            },
+            {
+              "kw": "drive",
+              "def": "the energy that pushes you to act"
+            }
+          ]
+        },
+        {
+          "text": "Fourth, you confuse sedation with rest.",
+          "keywords": [
+            {
+              "kw": "confuse A with B",
+              "def": "to mistake one thing for another"
+            },
+            {
+              "kw": "sedation",
+              "def": "a state of reduced alertness or sleepiness"
+            }
+          ]
+        },
+        {
+          "text": "At night, you scroll through feeds for 2 hours to unwind.",
+          "keywords": [
+            {
+              "kw": "feeds",
+              "def": "streams of posts on social media"
+            },
+            {
+              "kw": "unwind",
+              "def": "to relax after being busy or stressed"
+            }
+          ]
+        },
+        {
+          "text": "Yet, you wake up just as exhausted as when you went to bed.",
+          "keywords": [
+            {
+              "kw": "just as ... as",
+              "def": "to exactly the same degree"
+            },
+            {
+              "kw": "exhausted",
+              "def": "extremely tired"
+            }
+          ]
+        },
+        {
+          "text": "High novelty scrolling is not rest.",
+          "keywords": [
+            {
+              "kw": "novelty",
+              "def": "the quality of being new or different"
+            },
+            {
+              "kw": "high novelty scrolling",
+              "def": "moving quickly through a stream of new content"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "wade through",
+          "pos": "phr. v.",
+          "def": "to get through something slowly and with effort"
+        },
+        {
+          "word": "drive",
+          "pos": "n.",
+          "def": "the motivation to start or keep doing something"
+        },
+        {
+          "word": "unwind",
+          "pos": "v.",
+          "def": "to let go of tension after a busy day"
+        },
+        {
+          "word": "exhausted",
+          "pos": "adj.",
+          "def": "having very little energy left"
+        },
+        {
+          "word": "novelty",
+          "pos": "n.",
+          "def": "the appeal of something new or unfamiliar"
+        }
+      ],
+      "speaking": [
+        {
+          "en": "What small task do you put off even though it only takes a minute?",
+          "cn": "有什麼小事明明只要一分鐘，你卻常常拖著不做？"
+        },
+        {
+          "en": "When does replying to a message feel like hard work for you?",
+          "cn": "什麼時候你會覺得回一則訊息都很費力？"
+        },
+        {
+          "en": "What helps you get started when you have very little energy?",
+          "cn": "沒什麼力氣的時候，什麼方法能幫你開始做事？"
+        },
+        {
+          "en": "How do you usually unwind at night, and how do you feel afterward?",
+          "cn": "你晚上通常怎麼放鬆？結束後感覺如何？"
+        },
+        {
+          "en": "Think of a morning when you woke up refreshed. What did you do the night before?",
+          "cn": "回想一個睡醒後神清氣爽的早晨。前一晚你做了什麼？"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "topic_en": "Making Room for Everyday Joy",
+      "topic_cn": "把注意力留給生活中的小樂趣",
+      "sentences": [
+        {
+          "text": "First, unstack your habits and practice strategic boredom.",
+          "keywords": [
+            {
+              "kw": "unstack your habits",
+              "def": "to separate activities you usually do together"
+            },
+            {
+              "kw": "strategic boredom",
+              "def": "choosing quiet time without extra entertainment"
+            }
+          ]
+        },
+        {
+          "text": "If you are eating, just eat.",
+          "keywords": [
+            {
+              "kw": "if you are eating",
+              "def": "while you are having a meal"
+            },
+            {
+              "kw": "just eat",
+              "def": "focus only on eating"
+            }
+          ]
+        },
+        {
+          "text": "If you take a 20-minute walk, leave your headphones behind.",
+          "keywords": [
+            {
+              "kw": "take a walk",
+              "def": "to go out on foot for pleasure"
+            },
+            {
+              "kw": "leave behind",
+              "def": "to go without taking something with you"
+            }
+          ]
+        },
+        {
+          "text": "Second, reverse Solomon's seesaw by putting friction before reward.",
+          "keywords": [
+            {
+              "kw": "seesaw",
+              "def": "a board that moves up on one side as the other goes down"
+            },
+            {
+              "kw": "friction",
+              "def": "effort or difficulty before getting what you want"
+            }
+          ]
+        },
+        {
+          "text": "Third, trade passive consumption for effortless creation that demands your full presence.",
+          "keywords": [
+            {
+              "kw": "trade A for B",
+              "def": "to give up one thing and choose another"
+            },
+            {
+              "kw": "full presence",
+              "def": "complete attention to what you are doing"
+            }
+          ]
+        },
+        {
+          "text": "Your mind has not lost the ability to feel joy.",
+          "keywords": [
+            {
+              "kw": "lose the ability to",
+              "def": "to no longer be able to do something"
+            },
+            {
+              "kw": "joy",
+              "def": "a strong feeling of happiness"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "strategic",
+          "pos": "adj.",
+          "def": "planned carefully to achieve a purpose"
+        },
+        {
+          "word": "friction",
+          "pos": "n.",
+          "def": "something that makes an action take more effort"
+        },
+        {
+          "word": "passive",
+          "pos": "adj.",
+          "def": "receiving or watching without taking an active part"
+        },
+        {
+          "word": "effortless",
+          "pos": "adj.",
+          "def": "feeling easy and natural to do"
+        },
+        {
+          "word": "presence",
+          "pos": "n.",
+          "def": "the state of being fully engaged in the moment"
+        }
+      ],
+      "speaking": [
+        {
+          "en": "Which two activities do you usually do together? What would it be like to separate them?",
+          "cn": "你通常會同時做哪兩件事？把它們分開做，感覺會如何？"
+        },
+        {
+          "en": "On a walk without headphones, what sounds would you notice near your home?",
+          "cn": "如果不戴耳機在家附近散步，你會注意到哪些聲音？"
+        },
+        {
+          "en": "What is one thing you could finish tomorrow before checking your phone?",
+          "cn": "明天看手機之前，你可以先完成哪一件事？"
+        },
+        {
+          "en": "If you traded ten minutes of scrolling for making something, what would you make?",
+          "cn": "如果把滑手機的十分鐘拿來創作，你想做出什麼？"
+        },
+        {
+          "en": "How would you sum up the article in your own words? Which idea would you try for a week, and why?",
+          "cn": "你會怎麼用自己的話總結這篇文章？你想挑哪個方法試一週？為什麼？"
+        }
+      ]
+    }
+  ]
+}
