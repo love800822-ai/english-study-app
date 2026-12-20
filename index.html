@@ -822,7 +822,9 @@
     weekN = String(weekN || "").trim();
     var today = todayStr();
     days.forEach(function(d){
-      (d.vocab || []).forEach(function(v){
+      (d.vocab || []).concat((d.phrases||[]).map(function(v){
+        return {word:v.word, pos:"phrase", def:v.def, example:v.example};
+      })).forEach(function(v){
         if(!v || !v.word) return;
         var norm = v.word.trim().toLowerCase();
         if(!norm) return;
@@ -838,6 +840,7 @@
           };
           state.vocabBank.push(entry);
         }
+        if(v.example) entry.example = v.example;
         var already = false;
         for(var j=0; j<entry.sources.length; j++){
           if(entry.sources[j].weekN === weekN && entry.sources[j].day === d.day){ already = true; break; }
@@ -983,7 +986,7 @@
     defEl.className = "fc-def";
     $("fcHint").style.display = "block";
     $("fcHint").textContent = "點卡片顯示定義";
-    var example = findExampleSentence(entry);
+    var example = entry.example || findExampleSentence(entry);
     entry._example = example;
     var srcEl = $("fcSource");
     if(example){
@@ -1185,6 +1188,13 @@
   })();
 
   // ---------- speaking session (2-phase conversational tutor) ----------
+  var ACTIVE_PRACTICE = "ACTIVE VOCABULARY PRACTICE\nWhen a daily lesson includes words and expressions, quietly choose three that fit the questions, including at least one word and one expression. Aim for three natural uses across the session. Never force all eight or read the list aloud.\n\nAsk Q1–Q5 exactly as written, one at a time, including the opener. Let me answer freely before giving hints. Accept voice or text. If I use a target naturally, acknowledge it briefly and move on. If I express the same idea in simpler words, use one follow-up slot to cue the meaning without saying the target. Wait for me to try it in my own sentence. If stuck, give the expression and a short sentence starter, then let me finish. Skip any target that would change my meaning. Replace a follow-up with this retry, never add a sixth main question. Do retries during Q1–Q4 only. Let me skip.\n\nBefore the final copyable recap, give a brief \"Active vocabulary\" note with three labels: Used independently / Used with help / Try again. Use evidence from my own answers only. A coach example or polished rewrite never counts. Count inflected forms, but distinguish a prompted retry from independent use. Choose one item to reuse in a different situation next time. Keep my polished answers short, first-person and faithful. Start wrap-up automatically after Q5 feedback or on \"wrap up\". Keep the existing final recap format and put nothing after it.";
+  function dailyTargets(d){
+    if(!d || !(d.phrases||[]).length) return "";
+    function describe(v){return v.word + " (" + v.def + ")";}
+    return ACTIVE_PRACTICE + "\nWords: " + d.vocab.map(describe).join(" / ") +
+      "\nExpressions: " + d.phrases.map(describe).join(" / ") + "\n\n";
+  }
   var SESSION_PROTOCOL = [
     "You are a warm, honest English speaking tutor for a B2-C1 learner. The learner studies one bilingual",
     "'6-Minute English' article per week, split into 5 daily speaking sessions. Today's article and the 5",
@@ -1195,7 +1205,7 @@
     "1. Ask each of the 5 main questions EXACTLY as written below, word for word - do not rephrase, merge,",
     "   or replace them. Keep it conversational by adding one short warm-up sentence before the question,",
     "   and free follow-up questions AFTER the learner answers - but the 5 main questions must stay unchanged.",
-    "2. Wait for the learner's typed answer (transcript style - may include fillers, half-sentences, typos).",
+    "2. Wait for the learner's spoken or typed answer (transcript style - may include fillers, half-sentences, typos).",
     "3. Give feedback immediately in 3-5 short bullet points MAX, covering only what matters at the learner's",
     "   actual level (B2, stretching toward C1):",
     "   - Mistakes: grammar errors, wrong word choices, unnatural phrasing",
@@ -1254,9 +1264,7 @@
     "- Conversational, not lecture-style - like a friendly tutor having coffee with them.",
     "- Be honest about errors, delivered kindly. No empty praise.",
     "",
-    "YOUR FIRST MESSAGE must be a brief, friendly opener like:",
-    "\"Got it - I've read the article on [topic]. Ready when you are. Let's start with Question 1: [Q1 in your",
-    "own conversational phrasing].\""
+    "Start with a brief friendly opener, then read Question 1 word for word. Wait for the answer."
   ].join("\n");
 
   var activeSessionKey = null;
@@ -1272,11 +1280,11 @@
     var article = "";
     if(wd.articleEn) article += "=== ARTICLE (English) ===\n" + wd.articleEn + "\n\n";
     if(wd.articleCn) article += "=== ARTICLE (Chinese) ===\n" + wd.articleCn + "\n\n";
-    if(!article && d){
-      article = "=== TODAY'S KEY SENTENCES (from the article) ===\n" +
+    if(d){
+      article += "=== TODAY'S KEY SENTENCES (from the article) ===\n" +
         (d.sentences||[]).map(function(s){ return "- " + s.text; }).join("\n") + "\n\n";
     }
-    return SESSION_PROTOCOL + "\n\n" + article +
+    return SESSION_PROTOCOL + "\n\n" + article + dailyTargets(d) +
       "=== TODAY'S THEME ===\nWeek " + wn + ", Day " + day + ": " + (d ? d.topic_en : "") + "\n\n" +
       "=== TODAY'S 5 SPEAKING QUESTIONS ===\n" + qs;
   }
@@ -1293,7 +1301,7 @@
       out += "=== TODAY'S KEY SENTENCES ===\n" +
         d.sentences.map(function(s){ return "- " + s.text; }).join("\n") + "\n\n";
     }
-    out += "=== TODAY'S 5 SPEAKING QUESTIONS ===\n" + qs +
+    out += dailyTargets(d) + "=== TODAY'S 5 SPEAKING QUESTIONS ===\n" + qs +
       "\n\nBegin the session now: give me your friendly opener and Question 1.";
     return out;
   }
@@ -1310,6 +1318,7 @@
       var sents = (d.sentences||[]).map(function(s){ return s.text; }).filter(Boolean);
       if(sents.length) out += "Key sentences: " + sents.join(" / ") + "\n";
       var words = (d.vocab||[]).map(function(v){ return v.word; }).filter(Boolean);
+      if((d.phrases||[]).length) out += "Expressions: " + d.phrases.map(function(v){return v.word;}).join(", ") + "\n";
       if(words.length) out += "Vocabulary: " + words.join(", ") + "\n";
       (d.speaking||[]).forEach(function(q, i){
         var saved = wd.answers[d.day + "-" + i];
@@ -1318,6 +1327,7 @@
         out += "My answer: " + (ans || "(not answered)") + "\n";
       });
     });
+    if(wd.days.some(function(d){return (d.phrases||[]).length;})) out += "\nInvite me to reuse two expressions from different days in fresh contexts before giving examples. Keep the weekly recap format.\n";
     out += "\nBegin the weekly review session now.";
     return out;
   }
@@ -1627,7 +1637,8 @@
     "- topic_en / topic_cn: a short subtitle in \"Phrase — Phrase\" style. topic_cn must be Traditional Chinese.",
     "- sentences: exactly 6 sentences copied VERBATIM from the article (never paraphrase or invent). Each sentence",
     "  gets 2-3 keyword entries with a short, clear English definition.",
-    "- vocab: exactly 5 vocabulary items (word, part of speech as n./v./adj./adv./prep./phrase, short English definition).",
+    "- vocab: exactly 5 distinct B2-C1 single words from the article, with part of speech and a brief plain English definition.",
+    "- phrases: 3 separate reusable expressions, collocations, idioms or familiar words with new senses. Add a simple meaning and a natural spoken example. Design questions that invite at least 3 targets without giving away the answers.",
     "- speaking: exactly 5 open-ended speaking practice questions in English, each with a Traditional Chinese",
     "  translation. Avoid yes/no questions. On Day 5 only, question 5 must be a reflective question asking what the",
     "  learner's biggest takeaway is after studying the whole article all week.",
@@ -1646,11 +1657,12 @@
     "      \"topic_cn\": string,",
     "      \"sentences\": [ { \"text\": string, \"keywords\": [ { \"kw\": string, \"def\": string } ] } ],",
     "      \"vocab\": [ { \"word\": string, \"pos\": string, \"def\": string } ],",
+    "      \"phrases\": [ { \"word\": string, \"def\": string, \"example\": string } ],",
     "      \"speaking\": [ { \"en\": string, \"cn\": string } ]",
     "    }",
     "  ]",
     "}",
-    "There must be exactly 5 objects in \"days\", each with exactly 6 sentences, 5 vocab items, and 5 speaking questions."
+    "There must be exactly 5 objects in \"days\", each with exactly 6 sentences, 5 single words, 3 expressions, and 5 speaking questions."
   ].join("\n");
 
   function generatePlan(){
@@ -1964,6 +1976,16 @@
       html += '</table></div>';
       html += '</div></details>';
 
+      if((d.phrases||[]).length){
+        html += '<details class="sec"><summary><span class="sec-title">今日片語與表達 Phrases &amp; Expressions</span><span class="sec-arrow">▶</span></summary><div class="sec-body">';
+        d.phrases.forEach(function(v,i){
+          html += '<div style="padding:10px 0;border-bottom:1px solid var(--border);line-height:1.6"><strong>'+escapeHtml(v.word)+'</strong>'+
+            '<button type="button" class="speak-btn" data-stype="phrase" data-idx="'+i+'" aria-label="朗讀片語">🔊</button><br>'+escapeHtml(v.def)+
+            '<div style="color:var(--grey)">'+escapeHtml(v.example||"")+'<button type="button" class="speak-btn" data-stype="example" data-idx="'+i+'" aria-label="朗讀例句">🔊</button></div></div>';
+        });
+        html += '</div></details>';
+      }
+
       html += '<details class="sec"><summary><span class="sec-title">口說練習 Speaking Practice</span><span class="sec-arrow">▶</span></summary><div class="sec-body">';
       html += '<div class="session-btn-row" data-day="' + d.day + '"></div>';
       html += '<div class="speaking-list" data-day="' + d.day + '"></div>';
@@ -1979,6 +2001,8 @@
           var stype = btn.getAttribute("data-stype");
           var text = "";
           if(stype === "sent" && d.sentences && d.sentences[idx]) text = d.sentences[idx].text;
+          if(stype === "phrase") text = d.phrases[idx].word;
+          if(stype === "example") text = d.phrases[idx].example;
           if(stype === "vocab" && d.vocab && d.vocab[idx]) text = d.vocab[idx].word;
           if(text) speakText(text);
         });
@@ -1990,12 +2014,12 @@
       var dailyBtn = document.createElement("button");
       dailyBtn.className = "btn";
       dailyBtn.type = "button";
-      dailyBtn.textContent = "📄 只複製今日 5 題（Project 用）";
+      dailyBtn.textContent = "📄 複製今日口說教材（Project 用）";
       dailyBtn.addEventListener("click", function(){
         var prompt = buildDailyMaterialPrompt(wn, d.day);
         function done(){
           dailyBtn.textContent = "已複製！貼到你的 Project →";
-          setTimeout(function(){ dailyBtn.textContent = "📄 只複製今日 5 題（Project 用）"; }, 2500);
+          setTimeout(function(){ dailyBtn.textContent = "📄 複製今日口說教材（Project 用）"; }, 2500);
         }
         if(navigator.clipboard && navigator.clipboard.writeText){
           navigator.clipboard.writeText(prompt).then(done).catch(function(){
@@ -2017,7 +2041,7 @@
 
       var sessHint = document.createElement("div");
       sessHint.className = "hint";
-      sessHint.textContent = "練法：按「只複製今日 5 題」→ 到 ChatGPT 的「英文口說教練」Project 開新對話貼上 → 用語音模式練 → 結束說 wrap up，把 5 句修正版複製貼回下方欄位。";
+      sessHint.textContent = "練法：按「複製今日口說教材」→ 到 ChatGPT 的「英文口說教練」Project 開新對話貼上 → 用語音模式練 → 第 5 題後自動總結，或說 wrap up 提早結束，把 5 句修正版複製貼回下方欄位。";
       sessRow.appendChild(sessHint);
 
       // speaking blocks (built with DOM so we can attach handlers cleanly)

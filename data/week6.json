@@ -90,29 +90,46 @@
       ],
       "vocab": [
         {
-          "word": "uninterrupted",
+          "word": "hollow",
           "pos": "adj.",
-          "def": "lasting without anyone or anything disturbing you"
+          "def": "empty inside, with little real feeling"
         },
         {
-          "word": "crave",
+          "word": "assume",
           "pos": "v.",
-          "def": "to have a strong desire for something, especially food"
+          "def": "to accept something as true without checking"
         },
         {
-          "word": "barely",
+          "word": "permanently",
           "pos": "adv.",
-          "def": "only just, or almost not at all"
+          "def": "in a way that lasts or does not change back"
         },
         {
-          "word": "register",
+          "word": "stare",
           "pos": "v.",
-          "def": "to be noticed or have an effect on someone"
+          "def": "to look at one thing for a long time"
         },
         {
-          "word": "burned out",
-          "pos": "adj.",
-          "def": "too tired to keep going after a long period of pressure"
+          "word": "sensitivity",
+          "pos": "n.",
+          "def": "how strongly you react to something"
+        }
+      ],
+      "phrases": [
+        {
+          "word": "feel alive",
+          "def": "to feel full of energy",
+          "example": "Dancing makes me feel alive."
+        },
+        {
+          "word": "barely register",
+          "def": "to go almost unnoticed",
+          "example": "I was so tired that the news barely registered."
+        },
+        {
+          "word": "be burned out",
+          "def": "to be worn out by long-term stress",
+          "example": "I was burned out after three busy months."
         }
       ],
       "speaking": [
@@ -224,29 +241,46 @@
       ],
       "vocab": [
         {
-          "word": "unlearn",
-          "pos": "v.",
-          "def": "to stop thinking in a way you once learned"
+          "word": "myth",
+          "pos": "n.",
+          "def": "a widely believed idea that is false"
         },
         {
           "word": "expectation",
           "pos": "n.",
-          "def": "a belief about what is likely to happen"
-        },
-        {
-          "word": "spike",
-          "pos": "v.",
-          "def": "to increase suddenly and steeply"
+          "def": "what you think is likely to happen"
         },
         {
           "word": "adapt",
           "pos": "v.",
-          "def": "to change as you get used to new conditions"
+          "def": "to get used to a new situation"
         },
         {
           "word": "fade",
           "pos": "v.",
           "def": "to slowly lose strength or intensity"
+        },
+        {
+          "word": "threshold",
+          "pos": "n.",
+          "def": "the point at which something starts to happen"
+        }
+      ],
+      "phrases": [
+        {
+          "word": "raise the bar",
+          "def": "to set a higher standard",
+          "example": "That hotel really raised the bar for me."
+        },
+        {
+          "word": "better than expected",
+          "def": "more enjoyable or successful than predicted",
+          "example": "My first class went better than expected."
+        },
+        {
+          "word": "the gap between A and B",
+          "def": "the difference between two things",
+          "example": "I noticed a gap between the ad and reality."
         }
       ],
       "speaking": [
@@ -358,29 +392,46 @@
       ],
       "vocab": [
         {
-          "word": "unbearably",
-          "pos": "adv.",
-          "def": "to a degree that feels very hard to tolerate"
-        },
-        {
-          "word": "restless",
-          "pos": "adj.",
-          "def": "unable to settle down or feel calm"
-        },
-        {
-          "word": "stimulated",
-          "pos": "adj.",
-          "def": "feeling interested or mentally active"
-        },
-        {
-          "word": "spark",
-          "pos": "n.",
-          "def": "a small, sudden feeling of energy or interest"
-        },
-        {
-          "word": "evaporate",
+          "word": "generate",
           "pos": "v.",
-          "def": "to disappear quickly, especially a feeling or a hope"
+          "def": "to produce something, such as interest or energy"
+        },
+        {
+          "word": "multiple",
+          "pos": "adj.",
+          "def": "involving several things at the same time"
+        },
+        {
+          "word": "chase",
+          "pos": "n.",
+          "def": "the effort or excitement of trying to get something"
+        },
+        {
+          "word": "track",
+          "pos": "v.",
+          "def": "to follow the progress or location of something"
+        },
+        {
+          "word": "brief",
+          "pos": "adj.",
+          "def": "lasting only a short time"
+        }
+      ],
+      "phrases": [
+        {
+          "word": "hold your attention",
+          "def": "to keep you interested",
+          "example": "A good story can hold my attention for hours."
+        },
+        {
+          "word": "the moment ...",
+          "def": "as soon as something happens",
+          "example": "I relax the moment I get home."
+        },
+        {
+          "word": "a brief spark of ...",
+          "def": "a sudden feeling that quickly passes",
+          "example": "I felt a brief spark of excitement when my order shipped."
         }
       ],
       "speaking": [
@@ -492,29 +543,46 @@
       ],
       "vocab": [
         {
-          "word": "wade through",
-          "pos": "phr. v.",
-          "def": "to get through something slowly and with effort"
-        },
-        {
-          "word": "drive",
+          "word": "feed",
           "pos": "n.",
-          "def": "the motivation to start or keep doing something"
+          "def": "a list of posts shown to you on a social platform"
         },
         {
-          "word": "unwind",
-          "pos": "v.",
-          "def": "to let go of tension after a busy day"
-        },
-        {
-          "word": "exhausted",
+          "word": "rapid",
           "pos": "adj.",
-          "def": "having very little energy left"
+          "def": "happening very quickly"
         },
         {
-          "word": "novelty",
+          "word": "loop",
           "pos": "n.",
-          "def": "the appeal of something new or unfamiliar"
+          "def": "a sequence that repeats itself"
+        },
+        {
+          "word": "pathway",
+          "pos": "n.",
+          "def": "a route that signals can travel along"
+        },
+        {
+          "word": "reward",
+          "pos": "n.",
+          "def": "something pleasant you get from doing something"
+        }
+      ],
+      "phrases": [
+        {
+          "word": "wade through",
+          "def": "to work slowly through something difficult",
+          "example": "I had to wade through a hundred emails."
+        },
+        {
+          "word": "confuse A with B",
+          "def": "to mistake one thing for another",
+          "example": "I sometimes confuse being busy with being productive."
+        },
+        {
+          "word": "just as ... as ...",
+          "def": "to the same degree",
+          "example": "I felt just as tired as I did before my break."
         }
       ],
       "speaking": [
@@ -628,27 +696,44 @@
         {
           "word": "strategic",
           "pos": "adj.",
-          "def": "planned carefully to achieve a purpose"
+          "def": "carefully planned to achieve a purpose"
         },
         {
-          "word": "friction",
-          "pos": "n.",
-          "def": "something that makes an action take more effort"
+          "word": "reverse",
+          "pos": "v.",
+          "def": "to make something go in the opposite direction"
         },
         {
           "word": "passive",
           "pos": "adj.",
-          "def": "receiving or watching without taking an active part"
+          "def": "receiving something without actively taking part"
         },
         {
-          "word": "effortless",
-          "pos": "adj.",
-          "def": "feeling easy and natural to do"
-        },
-        {
-          "word": "presence",
+          "word": "consumption",
           "pos": "n.",
-          "def": "the state of being fully engaged in the moment"
+          "def": "the act of using something, such as media or energy"
+        },
+        {
+          "word": "satisfaction",
+          "pos": "n.",
+          "def": "a good feeling after doing something well"
+        }
+      ],
+      "phrases": [
+        {
+          "word": "leave something behind",
+          "def": "to go somewhere without taking something",
+          "example": "I left my phone behind when I went for a walk."
+        },
+        {
+          "word": "trade A for B",
+          "def": "to give up one thing in exchange for another",
+          "example": "I traded ten minutes of scrolling for a quick sketch."
+        },
+        {
+          "word": "lose the ability to ...",
+          "def": "to no longer be able to do something",
+          "example": "I worry I'll lose the ability to focus for long periods."
         }
       ],
       "speaking": [
