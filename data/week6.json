@@ -90,29 +90,24 @@
       ],
       "vocab": [
         {
-          "word": "hollow",
-          "pos": "adj.",
-          "def": "empty inside, with little real feeling"
-        },
-        {
-          "word": "assume",
-          "pos": "v.",
-          "def": "to accept something as true without checking"
-        },
-        {
-          "word": "permanently",
-          "pos": "adv.",
-          "def": "in a way that lasts or does not change back"
-        },
-        {
           "word": "stare",
           "pos": "v.",
           "def": "to look at one thing for a long time"
         },
         {
-          "word": "sensitivity",
-          "pos": "n.",
-          "def": "how strongly you react to something"
+          "word": "barely",
+          "pos": "adv.",
+          "def": "only just, or almost not at all"
+        },
+        {
+          "word": "register",
+          "pos": "v.",
+          "def": "to be noticed or have an effect on someone"
+        },
+        {
+          "word": "permanently",
+          "pos": "adv.",
+          "def": "in a way that lasts or does not change back"
         }
       ],
       "phrases": [
@@ -259,11 +254,6 @@
           "word": "fade",
           "pos": "v.",
           "def": "to slowly lose strength or intensity"
-        },
-        {
-          "word": "threshold",
-          "pos": "n.",
-          "def": "the point at which something starts to happen"
         }
       ],
       "phrases": [
@@ -400,11 +390,6 @@
           "word": "multiple",
           "pos": "adj.",
           "def": "involving several things at the same time"
-        },
-        {
-          "word": "chase",
-          "pos": "n.",
-          "def": "the effort or excitement of trying to get something"
         },
         {
           "word": "track",
@@ -546,26 +531,6 @@
           "word": "feed",
           "pos": "n.",
           "def": "a list of posts shown to you on a social platform"
-        },
-        {
-          "word": "rapid",
-          "pos": "adj.",
-          "def": "happening very quickly"
-        },
-        {
-          "word": "loop",
-          "pos": "n.",
-          "def": "a sequence that repeats itself"
-        },
-        {
-          "word": "pathway",
-          "pos": "n.",
-          "def": "a route that signals can travel along"
-        },
-        {
-          "word": "reward",
-          "pos": "n.",
-          "def": "something pleasant you get from doing something"
         }
       ],
       "phrases": [
@@ -712,11 +677,6 @@
           "word": "consumption",
           "pos": "n.",
           "def": "the act of using something, such as media or energy"
-        },
-        {
-          "word": "satisfaction",
-          "pos": "n.",
-          "def": "a good feeling after doing something well"
         }
       ],
       "phrases": [
