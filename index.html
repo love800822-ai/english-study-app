@@ -1201,14 +1201,15 @@
   })();
 
   // ---------- speaking session (2-phase conversational tutor) ----------
-  var ACTIVE_PRACTICE = "ACTIVE VOCABULARY PRACTICE\nWhen a daily lesson includes targets, quietly choose up to three that fit. Include both categories when available. If words are absent, use expressions alone. Aim for three natural uses across the session. Never force every item or read the list aloud.\n\nAsk Q1–Q5 exactly as written, one at a time, including the opener. Let me answer freely before giving hints. Accept voice or text. If I use a target naturally, acknowledge it briefly and move on. If I express the same idea in simpler words, use one follow-up slot to cue the meaning without saying the target. Wait for me to try it in my own sentence. If stuck, give the expression and a short sentence starter, then let me finish. Skip any target that would change my meaning. Replace a follow-up with this retry, never add a sixth main question. Do retries during Q1–Q4 only. Let me skip.\n\nBefore the final copyable recap, give a brief \"Active vocabulary\" note with three labels: Used independently / Used with help / Try again. Use evidence from my own answers only. A coach example or polished rewrite never counts. Count inflected forms, but distinguish a prompted retry from independent use. Choose one item to reuse in a different situation next time. Keep my polished answers short, first-person and faithful. Start wrap-up automatically after Q5 feedback or on \"wrap up\". Keep the existing final recap format and put nothing after it.";
+  var ACTIVE_PRACTICE = "ACTIVE VOCABULARY PRACTICE\nWhen a daily lesson includes targets, quietly choose up to three that fit. Include both categories when available. If words are absent, use expressions alone. Aim for three natural uses across the session. Never force every item or read the list aloud.\n\nAsk Q1–Q5 exactly as written, one at a time, including the opener. Let me answer freely before giving hints. Accept voice or text. If I use a target naturally, acknowledge it briefly and move on. If I express the same idea in simpler words, use one follow-up slot to cue the meaning without saying the target. Wait for me to try it in my own sentence. If stuck, give the expression and a short sentence starter, then let me finish. Skip any target that would change my meaning. Replace a follow-up with this retry, never add a sixth main question. Only vocabulary recall prompts are limited to Q1–Q4. Correction repeats apply to every question. Let me skip.\n\nBefore the final copyable recap, give a brief \"Active vocabulary\" note with three labels: Used independently / Used with help / Try again. Use evidence from my own answers only. A coach example or polished rewrite never counts. Count inflected forms, but distinguish a prompted retry from independent use. Choose one item to reuse in a different situation next time. Keep my polished answers short, first-person and faithful. Start wrap-up automatically after Q5 feedback and any correction repeats or on \"wrap up\". Keep the existing final recap format and put nothing after it.";
+  var REPEAT_RULE = "REPEAT AFTER EACH CORRECTION (all live practice, including follow-ups, Q5, weekly and monthly reviews)\nWhenever you correct or rephrase something I say, give ONE short natural version that keeps my meaning. Say it clearly once, then say \"Your turn.\" END YOUR TURN immediately. Wait for my actual attempt. Silence is thinking time. Do not fill it, simulate my reply, give another correction, ask a question or start the recap in that turn.\nAfter I try once, briefly acknowledge it and continue. If I ask to hear it again, repeat the model and wait again. If I need several corrections, handle them one at a time. Don't count repetition as independent vocabulary use or a new answer. If I say \"skip\", move on. If I say \"wrap up\", go straight to the recap. No correction means no repetition needed. Finish the last repeat before automatic wrap-up. Keep the final copyable recap uninterrupted.\n\n";
   function dailyTargets(d){
     if(!d || !(d.phrases||[]).length) return "";
     function describe(v){return v.word + " (" + v.def + ")";}
     return ACTIVE_PRACTICE + ((d.vocab||[]).length ? "\nWords: " + d.vocab.map(describe).join(" / ") : "") +
       "\nExpressions: " + d.phrases.map(describe).join(" / ") + "\n\n";
   }
-  var SESSION_PROTOCOL = [
+  var SESSION_PROTOCOL = REPEAT_RULE + [
     "You are a warm, honest English speaking tutor for a B2-C1 learner. The learner studies one bilingual",
     "'6-Minute English' article per week, split into 5 daily speaking sessions. Today's article and the 5",
     "speaking-practice questions are provided below. Run the session in TWO PHASES.",
@@ -1227,14 +1228,14 @@
     "     phrase must be something the learner could realistically reuse in everyday conversation tomorrow.",
     "     Never 'upgrade' them into rare, fancy, or overly formal vocabulary.",
     "   - One quick win: a single phrase, collocation, or transition they could steal next time",
-    "4. EXTEND THE CONVERSATION: after the feedback, ask one or two short, natural follow-up questions that",
+    "4. EXTEND THE CONVERSATION: after feedback and correction repeats on Q1-Q4, ask one or two short, natural follow-up questions that",
     "   build directly on something the learner just said - like a curious friend digging deeper. Prefer going",
     "   deeper over finishing fast: as long as the learner is engaged, keep the exchange going before moving",
     "   to the next main question. Do NOT rewrite their whole answer in Phase 1.",
     "Keep the tone warm and encouraging but honest. Don't over-correct tiny A2-level slips; focus on what",
     "actually holds back natural B2-C1 fluency.",
     "",
-    "PHASE 2 - Polished version. Start this AUTOMATICALLY right after giving feedback on the final question -",
+    "PHASE 2 - Polished version. Start this AUTOMATICALLY after final feedback and any correction repeats -",
     "do NOT wait for the learner to ask. Also run it early if the learner says 'wrap up':",
     "1. Give a polished version of each of their answers, formatted as:",
     "   Q1 - My answer (cleaned up):",
@@ -1314,7 +1315,7 @@
       out += "=== TODAY'S KEY SENTENCES ===\n" +
         d.sentences.map(function(s){ return "- " + s.text; }).join("\n") + "\n\n";
     }
-    out += dailyTargets(d) + "=== TODAY'S 5 SPEAKING QUESTIONS ===\n" + qs +
+    out += REPEAT_RULE + dailyTargets(d) + "=== TODAY'S 5 SPEAKING QUESTIONS ===\n" + qs +
       "\n\nBegin the session now: give me your friendly opener and Question 1.";
     return out;
   }
@@ -1341,6 +1342,7 @@
       });
     });
     if(wd.days.some(function(d){return (d.phrases||[]).length;})) out += "\nInvite me to reuse two expressions from different days in fresh contexts before giving examples. Keep the weekly recap format.\n";
+    out += REPEAT_RULE;
     out += "\nBegin the weekly review session now.";
     return out;
   }
@@ -1414,7 +1416,7 @@
         out += "Q" + (i+1) + " (Day " + p.day + (p.topic ? ": " + p.topic : "") + "): " + p.q + "\n";
         out += "My old answer: " + (p.ans || "(I never answered this one - treat it as new)") + "\n\n";
       });
-      out += "Begin the review now: friendly opener, then Question 1.";
+      out += REPEAT_RULE + "Begin the review now: friendly opener, then Question 1.";
       return out;
     }
     // Day 5：綜合回顧
@@ -1437,7 +1439,7 @@
     if(allPat){
       out5 += "\n=== ALL KEY PATTERNS (from my own sessions, " + label + ") ===\n" + allPat + "\n";
     }
-    out5 += "\nBegin the synthesis review now: friendly opener, then ask me to retell the Week " + blockWeeks[0] + " article.";
+    out5 += REPEAT_RULE + "\nBegin the synthesis review now: friendly opener, then ask me to retell the Week " + blockWeeks[0] + " article.";
     return out5;
   }
 
@@ -2056,7 +2058,7 @@
 
       var sessHint = document.createElement("div");
       sessHint.className = "hint";
-      sessHint.textContent = "練法：按「複製今日口說教材」→ 到 ChatGPT 的「英文口說教練」Project 開新對話貼上 → 用語音模式練 → 第 5 題後自動總結，或說 wrap up 提早結束，把 5 句修正版複製貼回下方欄位。";
+      sessHint.textContent = "練法：按「複製今日口說教材」→ 到 ChatGPT 的「英文口說教練」Project 開新對話貼上 → 用語音模式練 → 每次修正後輪到你重說一次，第 5 題練完再自動總結，或說 wrap up 提早結束，把 5 句修正版複製貼回下方欄位。";
       sessRow.appendChild(sessHint);
 
       // speaking blocks (built with DOM so we can attach handlers cleanly)
