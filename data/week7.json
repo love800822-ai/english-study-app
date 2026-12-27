@@ -108,6 +108,11 @@
           "word": "elementary",
           "pos": "adj.",
           "def": "relating to the first years of school"
+        },
+        {
+          "word": "vigil",
+          "pos": "n.",
+          "def": "a quiet gathering to show support or concern"
         }
       ],
       "phrases": [
@@ -254,6 +259,11 @@
           "word": "closure",
           "pos": "n.",
           "def": "the act of shutting a school or business"
+        },
+        {
+          "word": "injunction",
+          "pos": "n.",
+          "def": "a court order requiring someone to do or stop doing something"
         }
       ],
       "phrases": [
@@ -390,6 +400,21 @@
           "word": "autism",
           "pos": "n.",
           "def": "a developmental difference that can affect communication and sensory experiences"
+        },
+        {
+          "word": "within",
+          "pos": "prep.",
+          "def": "before a period ends or inside an area"
+        },
+        {
+          "word": "face",
+          "pos": "v.",
+          "def": "to have to deal with a difficult situation"
+        },
+        {
+          "word": "program",
+          "pos": "n.",
+          "def": "a set of classes or services designed for a specific need"
         }
       ],
       "phrases": [
@@ -536,6 +561,11 @@
           "word": "inappropriate",
           "pos": "adj.",
           "def": "unsuitable for a particular person or situation"
+        },
+        {
+          "word": "underenrollment",
+          "pos": "n.",
+          "def": "a situation in which a school has fewer students than planned"
         }
       ],
       "phrases": [

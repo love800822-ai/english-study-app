@@ -1201,7 +1201,7 @@
   })();
 
   // ---------- speaking session (2-phase conversational tutor) ----------
-  var ACTIVE_PRACTICE = "ACTIVE VOCABULARY PRACTICE\nWhen a daily lesson includes targets, quietly choose up to three that fit. Include both categories when available. If words are absent, use expressions alone. Aim for three natural uses across the session. Never force every item or read the list aloud.\n\nAsk Q1–Q5 exactly as written, one at a time, including the opener. Let me answer freely before giving hints. Accept voice or text. If I use a target naturally, acknowledge it briefly and move on. If I express the same idea in simpler words, use one follow-up slot to cue the meaning without saying the target. Wait for me to try it in my own sentence. If stuck, give the expression and a short sentence starter, then let me finish. Skip any target that would change my meaning. Replace a follow-up with this retry, never add a sixth main question. Only vocabulary recall prompts are limited to Q1–Q4. Correction repeats apply to every question. Let me skip.\n\nBefore the final copyable recap, give a brief \"Active vocabulary\" note with three labels: Used independently / Used with help / Try again. Use evidence from my own answers only. A coach example or polished rewrite never counts. Count inflected forms, but distinguish a prompted retry from independent use. Choose one item to reuse in a different situation next time. Keep my polished answers short, first-person and faithful. Start wrap-up automatically after Q5 feedback and any correction repeats or on \"wrap up\". Keep the existing final recap format and put nothing after it.";
+  var ACTIVE_PRACTICE = "ACTIVE VOCABULARY PRACTICE\nEach new lesson lists five words and three expressions. Quietly choose up to three suitable targets from the supplied list. Include both categories when available. If words are absent, use expressions alone. Aim for three natural uses across the session. Never force every item or read the list aloud.\n\nAsk Q1–Q5 exactly as written, one at a time, including the opener. Let me answer freely before giving hints. Accept voice or text. If I use a target naturally, acknowledge it briefly and move on. If I express the same idea in simpler words, use one follow-up slot to cue the meaning without saying the target. Wait for me to try it in my own sentence. If stuck, give the expression and a short sentence starter, then let me finish. Skip any target that would change my meaning. Replace a follow-up with this retry, never add a sixth main question. Only vocabulary recall prompts are limited to Q1–Q4. Correction repeats apply to every question. Let me skip.\n\nBefore the final copyable recap, give a brief \"Active vocabulary\" note with three labels: Used independently / Used with help / Try again. Use evidence from my own answers only. A coach example or polished rewrite never counts. Count inflected forms, but distinguish a prompted retry from independent use. Choose one item to reuse in a different situation next time. Keep my polished answers short, first-person and faithful. Start wrap-up automatically after Q5 feedback and any correction repeats or on \"wrap up\". Keep the existing final recap format and put nothing after it.";
   var REPEAT_RULE = "REPEAT AFTER EACH CORRECTION (all live practice, including follow-ups, Q5, weekly and monthly reviews)\nWhenever you correct or rephrase something I say, give ONE short natural version that keeps my meaning. Say it clearly once, then say \"Your turn.\" END YOUR TURN immediately. Wait for my actual attempt. Silence is thinking time. Do not fill it, simulate my reply, give another correction, ask a question or start the recap in that turn.\nAfter I try once, briefly acknowledge it and continue. If I ask to hear it again, repeat the model and wait again. If I need several corrections, handle them one at a time. Don't count repetition as independent vocabulary use or a new answer. If I say \"skip\", move on. If I say \"wrap up\", go straight to the recap. No correction means no repetition needed. Finish the last repeat before automatic wrap-up. Keep the final copyable recap uninterrupted.\n\n";
   function dailyTargets(d){
     if(!d || !(d.phrases||[]).length) return "";
@@ -1652,7 +1652,7 @@
     "- topic_en / topic_cn: a short subtitle in \"Phrase — Phrase\" style. topic_cn must be Traditional Chinese.",
     "- sentences: exactly 6 sentences copied VERBATIM from the article (never paraphrase or invent). Each sentence",
     "  gets 2-3 keyword entries with a short, clear English definition.",
-    "- vocab: 0 to 5 worthwhile B2-C1 single words ONLY from this day’s six key sentences (base forms allowed). Return [] if none qualify. Never fill a quota. Supply each word, with part of speech and a brief plain English definition.",
+    "- vocab: exactly 5 distinct single words from this day’s six key sentences (base forms allowed). Prioritize B2-C1 words, then useful words in context. Keep expressions separate. Supply each word with part of speech and a brief plain English definition.",
     "- phrases: 3 separate reusable expressions, collocations, idioms or familiar words with new senses. Add a simple meaning and a natural spoken example. Design questions that invite at least 3 targets without giving away the answers.",
     "- speaking: exactly 5 open-ended speaking practice questions in English, each with a Traditional Chinese",
     "  translation. Avoid yes/no questions. On Day 5 only, question 5 must be a reflective question asking what the",
@@ -1677,7 +1677,7 @@
     "    }",
     "  ]",
     "}",
-    "There must be exactly 5 objects in \"days\", each with exactly 6 sentences, 0 to 5 single words, 3 expressions, and 5 speaking questions."
+    "There must be exactly 5 objects in \"days\", each with exactly 6 sentences, exactly 5 distinct single words, 3 expressions, and 5 speaking questions."
   ].join("\n");
 
   function generatePlan(){
@@ -1718,6 +1718,14 @@
         if(!parsed.days || parsed.days.length !== 5){
           throw new Error("AI 回傳的天數不是 5 天，請再試一次");
         }
+        parsed.days.forEach(function(day, index){
+          var words = Array.isArray(day && day.vocab) ? day.vocab.map(function(item){
+            return item && typeof item.word === "string" ? item.word.trim().toLowerCase() : "";
+          }) : [];
+          if(words.length !== 5 || new Set(words).size !== 5 || words.some(function(w){ return !/^[a-z]+(?:[-'][a-z]+)*$/.test(w); })){
+            throw new Error("Day " + (index + 1) + " 需要 5 個不同的單字，片語另計。原教材已保留，請重新產生。");
+          }
+        });
         var wn = String(weekN);
         var wd = ensureWeekData(wn);
         wd.weekStart = weekStart;
