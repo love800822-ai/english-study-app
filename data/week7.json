@@ -1,0 +1,733 @@
+{
+  "weekN": "7",
+  "weekStart": "2026-12-28",
+  "articleEn": "Falling Enrollment and School Closures in the US",
+  "articleCn": "生源減少、學校關停：美國教育系統面臨新挑戰",
+  "days": [
+    {
+      "day": 1,
+      "topic_en": "Ten Schools Face a Vote",
+      "topic_cn": "十所學校可能停辦，家長如何發聲？",
+      "sentences": [
+        {
+          "text": "It is the final push for some Broward County parents, teachers, and students fighting to keep their schools from closing.",
+          "keywords": [
+            {
+              "kw": "final push",
+              "def": "one last effort to achieve a goal"
+            },
+            {
+              "kw": "keep something from closing",
+              "def": "prevent a place from shutting down"
+            }
+          ]
+        },
+        {
+          "text": "The Broward County School Board is set to vote tomorrow on whether 10 schools in the district will have to close due to underenrollment.",
+          "keywords": [
+            {
+              "kw": "be set to",
+              "def": "be scheduled to do something"
+            },
+            {
+              "kw": "underenrollment",
+              "def": "having fewer students than planned"
+            }
+          ]
+        },
+        {
+          "text": "CBS News Miami's Brie Buckley is your reporter live at Oakland Park's Lloyd Estates Elementary, one of the schools on that list.",
+          "keywords": [
+            {
+              "kw": "live",
+              "def": "being broadcast as events happen"
+            },
+            {
+              "kw": "elementary",
+              "def": "for children in their first years of school"
+            }
+          ]
+        },
+        {
+          "text": "But Bri, protesters hope the school board can have a change of heart, right?",
+          "keywords": [
+            {
+              "kw": "protesters",
+              "def": "people who publicly oppose a decision"
+            },
+            {
+              "kw": "a change of heart",
+              "def": "a change in how someone feels about a decision"
+            }
+          ]
+        },
+        {
+          "text": "Yeah, and they're trying to make their voice heard tonight.",
+          "keywords": [
+            {
+              "kw": "make their voice heard",
+              "def": "get people to listen to their views"
+            },
+            {
+              "kw": "tonight",
+              "def": "during this evening"
+            }
+          ]
+        },
+        {
+          "text": "There's a vigil that's planned to start here at 5:30.",
+          "keywords": [
+            {
+              "kw": "vigil",
+              "def": "a quiet gathering to show support"
+            },
+            {
+              "kw": "planned to start",
+              "def": "expected to begin at a certain time"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "county",
+          "pos": "n.",
+          "def": "a local government area within a US state"
+        },
+        {
+          "word": "district",
+          "pos": "n.",
+          "def": "an area whose public schools are managed together"
+        },
+        {
+          "word": "protester",
+          "pos": "n.",
+          "def": "someone who publicly objects to a policy or plan"
+        },
+        {
+          "word": "elementary",
+          "pos": "adj.",
+          "def": "relating to the first years of school"
+        }
+      ],
+      "phrases": [
+        {
+          "word": "be set to",
+          "def": "be expected to do something",
+          "example": "Our library is set to reopen in March."
+        },
+        {
+          "word": "have a change of heart",
+          "def": "change your mind about a decision",
+          "example": "I had a change of heart and decided to stay."
+        },
+        {
+          "word": "make your voice heard",
+          "def": "get others to listen to your opinion",
+          "example": "I joined the meeting to make my voice heard."
+        }
+      ],
+      "speaking": [
+        {
+          "en": "What place from your childhood would you fight to keep open? Why?",
+          "cn": "你會想盡力留下童年時的哪個地方？為什麼？"
+        },
+        {
+          "en": "What would you miss most if your old school closed?",
+          "cn": "如果母校停辦，你最捨不得什麼？"
+        },
+        {
+          "en": "When did you last have a change of heart? What changed your mind?",
+          "cn": "你上次改變心意是什麼時候？什麼讓你改變想法？"
+        },
+        {
+          "en": "How would you get busy parents to join a school meeting?",
+          "cn": "你會怎麼邀請忙碌的家長參加學校會議？"
+        },
+        {
+          "en": "You have twenty seconds to speak before the vote. What would you say?",
+          "cn": "表決前你有二十秒發言，你會說什麼？"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "topic_en": "What Can Change in 30 Days?",
+      "topic_cn": "法院暫緩一校的決策，三十天能做什麼？",
+      "sentences": [
+        {
+          "text": "I'm going to step out of the way.",
+          "keywords": [
+            {
+              "kw": "step out of the way",
+              "def": "move aside so others can see"
+            },
+            {
+              "kw": "I'm going to",
+              "def": "introduces an action you plan to take"
+            }
+          ]
+        },
+        {
+          "text": "You can see they're setting up for it right now.",
+          "keywords": [
+            {
+              "kw": "setting up",
+              "def": "getting a place ready for an event"
+            },
+            {
+              "kw": "right now",
+              "def": "at this moment"
+            }
+          ]
+        },
+        {
+          "text": "And actually, a city of Oakland Park spokesperson just came up to me and told me that the city filed an emergency motion to prevent the school board from shutting it down.",
+          "keywords": [
+            {
+              "kw": "spokesperson",
+              "def": "someone who speaks for an organization"
+            },
+            {
+              "kw": "file an emergency motion",
+              "def": "formally ask a court to act quickly"
+            }
+          ]
+        },
+        {
+          "text": "They tell me that a judge granted that injunction, meaning the school board cannot take action on Lloyd Estates for 30 days.",
+          "keywords": [
+            {
+              "kw": "granted that injunction",
+              "def": "approved a court order blocking an action"
+            },
+            {
+              "kw": "take action",
+              "def": "do something about a situation"
+            }
+          ]
+        },
+        {
+          "text": "Now, that's just one of the 10 schools as other communities are pushing back as well.",
+          "keywords": [
+            {
+              "kw": "one of the 10",
+              "def": "a single school in the group of ten"
+            },
+            {
+              "kw": "pushing back",
+              "def": "actively opposing a plan"
+            }
+          ]
+        },
+        {
+          "text": "Teachers, parents, and students have been fighting the proposed closure.",
+          "keywords": [
+            {
+              "kw": "have been fighting",
+              "def": "started resisting earlier and are still resisting"
+            },
+            {
+              "kw": "proposed closure",
+              "def": "a plan to shut a place down"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "spokesperson",
+          "pos": "n.",
+          "def": "a person who speaks publicly for a group"
+        },
+        {
+          "word": "motion",
+          "pos": "n.",
+          "def": "a formal request for a court decision"
+        },
+        {
+          "word": "grant",
+          "pos": "v.",
+          "def": "to officially approve a request"
+        },
+        {
+          "word": "closure",
+          "pos": "n.",
+          "def": "the act of shutting a school or business"
+        }
+      ],
+      "phrases": [
+        {
+          "word": "step out of the way",
+          "def": "move aside",
+          "example": "I stepped out of the way so the kids could see."
+        },
+        {
+          "word": "take action on",
+          "def": "do something about a specific issue",
+          "example": "We need to take action on the noise complaints."
+        },
+        {
+          "word": "push back against",
+          "def": "challenge a decision or idea",
+          "example": "We pushed back against the new schedule."
+        }
+      ],
+      "speaking": [
+        {
+          "en": "How would you explain the judge's decision to a worried parent in one sentence?",
+          "cn": "你會怎麼用一句話向焦慮的家長解釋法官的決定？"
+        },
+        {
+          "en": "Why might a family at another school still be worried?",
+          "cn": "為什麼其他學校的家庭可能還是很擔心？"
+        },
+        {
+          "en": "If you had thirty days to make a case for your school, where would you start?",
+          "cn": "如果有三十天能替學校爭取機會，你會從哪裡開始？"
+        },
+        {
+          "en": "Tell me about a time you pushed back against a decision. What happened?",
+          "cn": "分享一次你反對某項決定的經驗。後來怎麼了？"
+        },
+        {
+          "en": "What would you ask the city spokesperson that the report didn't answer?",
+          "cn": "報導裡有什麼沒說清楚的地方，是你想問市府發言人的？"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "topic_en": "Another Move for One Family",
+      "topic_cn": "一年內可能轉學兩次，孩子的支持怎麼接續？",
+      "sentences": [
+        {
+          "text": "So, this will be the second move for my son within one year period.",
+          "keywords": [
+            {
+              "kw": "second move",
+              "def": "another change of school"
+            },
+            {
+              "kw": "within",
+              "def": "before a period of time ends"
+            }
+          ]
+        },
+        {
+          "text": "Ricardo Gutierrez's son Davided is a student at Dolphin Bay Elementary.",
+          "keywords": [
+            {
+              "kw": "a student at",
+              "def": "someone who attends a particular school"
+            },
+            {
+              "kw": "Elementary",
+              "def": "short for elementary school in a school name"
+            }
+          ]
+        },
+        {
+          "text": "He's facing another move next year.",
+          "keywords": [
+            {
+              "kw": "facing",
+              "def": "having to deal with something ahead"
+            },
+            {
+              "kw": "another move",
+              "def": "one more change of schools"
+            }
+          ]
+        },
+        {
+          "text": "Not only that, my son's autistic, right?",
+          "keywords": [
+            {
+              "kw": "not only that",
+              "def": "introduces an additional concern"
+            },
+            {
+              "kw": "autistic",
+              "def": "on the autism spectrum"
+            }
+          ]
+        },
+        {
+          "text": "And he was in an autism program over there.",
+          "keywords": [
+            {
+              "kw": "autism program",
+              "def": "a program designed to support autistic students"
+            },
+            {
+              "kw": "over there",
+              "def": "at the place mentioned earlier"
+            }
+          ]
+        },
+        {
+          "text": "And then now I have to look for another school within the district that's going to have a program for him as well.",
+          "keywords": [
+            {
+              "kw": "look for",
+              "def": "try to find"
+            },
+            {
+              "kw": "within the district",
+              "def": "inside the area served by the school system"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "autistic",
+          "pos": "adj.",
+          "def": "on the autism spectrum"
+        },
+        {
+          "word": "autism",
+          "pos": "n.",
+          "def": "a developmental difference that can affect communication and sensory experiences"
+        }
+      ],
+      "phrases": [
+        {
+          "word": "face another move",
+          "def": "have to prepare to move again",
+          "example": "We just unpacked, and now we face another move."
+        },
+        {
+          "word": "not only that",
+          "def": "add a further point",
+          "example": "The bus is slow. Not only that, it stops running at six."
+        },
+        {
+          "word": "look for",
+          "def": "try to find",
+          "example": "I'm looking for a class close to home."
+        }
+      ],
+      "speaking": [
+        {
+          "en": "What helped you settle in the last time you joined a new group?",
+          "cn": "上次加入新團體時，什麼幫助你融入？"
+        },
+        {
+          "en": "Which part of changing schools twice might be hardest for a child? Why?",
+          "cn": "你覺得轉學兩次，對孩子來說哪個部分最難？為什麼？"
+        },
+        {
+          "en": "What would you ask a new school about its support program?",
+          "cn": "你會問新學校哪些關於支持課程的問題？"
+        },
+        {
+          "en": "How could the two teachers work together before the child's first day?",
+          "cn": "孩子到新學校報到前，兩校老師可以如何合作？"
+        },
+        {
+          "en": "Imagine the father is your friend. What specific help could you offer this week?",
+          "cn": "假設這位爸爸是你的朋友，這週你能提供什麼具體幫忙？"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "topic_en": "Would You Send a Six-Year-Old There?",
+      "topic_cn": "六歲孩子到國中校園上課，家長擔心什麼？",
+      "sentences": [
+        {
+          "text": "This is an amazing school, and it doesn't deserve to shut.",
+          "keywords": [
+            {
+              "kw": "deserve",
+              "def": "be worthy of a particular treatment"
+            },
+            {
+              "kw": "shut",
+              "def": "close permanently"
+            }
+          ]
+        },
+        {
+          "text": "District officials say students at Dolphin Bay could move to Glades Middle School, which would be converted to K through 8.",
+          "keywords": [
+            {
+              "kw": "district officials",
+              "def": "people in charge of the local school system"
+            },
+            {
+              "kw": "K through 8",
+              "def": "kindergarten through eighth grade"
+            }
+          ]
+        },
+        {
+          "text": "So, how are you going to tell me to put my six-year-old in a middle school environment?",
+          "keywords": [
+            {
+              "kw": "six-year-old",
+              "def": "a child who is six years old"
+            },
+            {
+              "kw": "environment",
+              "def": "the surroundings in which someone lives or learns"
+            }
+          ]
+        },
+        {
+          "text": "That's just inappropriate, and that is just not okay.",
+          "keywords": [
+            {
+              "kw": "inappropriate",
+              "def": "unsuitable for the situation"
+            },
+            {
+              "kw": "just not okay",
+              "def": "a strong way to say something is unacceptable"
+            }
+          ]
+        },
+        {
+          "text": "Other schools on the list include Silver Lakes Elementary, Hollywood Park Elementary, Forest Glenn Middle, and William Dandy Middle.",
+          "keywords": [
+            {
+              "kw": "on the list",
+              "def": "among the schools being considered"
+            },
+            {
+              "kw": "include",
+              "def": "have as part of a group"
+            }
+          ]
+        },
+        {
+          "text": "Superintendent Howard Hepern says there are 60,000 open seats as the district faces underenrollment.",
+          "keywords": [
+            {
+              "kw": "open seats",
+              "def": "available places for students"
+            },
+            {
+              "kw": "faces underenrollment",
+              "def": "has fewer students than planned"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "deserve",
+          "pos": "v.",
+          "def": "to be worthy of something"
+        },
+        {
+          "word": "official",
+          "pos": "n.",
+          "def": "someone with authority in an organization"
+        },
+        {
+          "word": "convert",
+          "pos": "v.",
+          "def": "to change something so it can serve a different purpose"
+        },
+        {
+          "word": "inappropriate",
+          "pos": "adj.",
+          "def": "unsuitable for a particular person or situation"
+        }
+      ],
+      "phrases": [
+        {
+          "word": "be converted to",
+          "def": "be changed to serve a new purpose",
+          "example": "The old gym was converted to a library."
+        },
+        {
+          "word": "on the list",
+          "def": "included among the options",
+          "example": "Is my old school on the list?"
+        },
+        {
+          "word": "open seats",
+          "def": "places still available",
+          "example": "There are two open seats in the morning class."
+        }
+      ],
+      "speaking": [
+        {
+          "en": "What would you notice first on a tour of a school for a six-year-old?",
+          "cn": "替六歲孩子參觀學校時，你會先留意什麼？"
+        },
+        {
+          "en": "How might younger children benefit from having older students nearby?",
+          "cn": "年紀小的孩子和大孩子在同一個校園，可能有什麼好處？"
+        },
+        {
+          "en": "Which spaces should different age groups share, and which should they use separately?",
+          "cn": "哪些空間適合不同年齡的孩子共用？哪些應該分開？"
+        },
+        {
+          "en": "The district has 60,000 open seats. What else would you want to know before choosing a school to close?",
+          "cn": "學區有六萬個空缺。決定停辦哪間學校前，你還想知道什麼？"
+        },
+        {
+          "en": "What would a principal need to show you to win your trust?",
+          "cn": "校長要讓你看到什麼，你才會放心？"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "topic_en": "Before the Vote — What Counts as Better?",
+      "topic_cn": "表決前的承諾，怎麼算學得更好？",
+      "sentences": [
+        {
+          "text": "He says that's due to affordability, lower birth rates, and immigration.",
+          "keywords": [
+            {
+              "kw": "affordability",
+              "def": "whether people can pay for what they need"
+            },
+            {
+              "kw": "birth rates",
+              "def": "numbers of births relative to population size"
+            }
+          ]
+        },
+        {
+          "text": "Our commitment is to ensure that students transitioning to a new school will have better learning opportunities, better outcomes, be better experiences that align to their interest.",
+          "keywords": [
+            {
+              "kw": "commitment",
+              "def": "a firm promise"
+            },
+            {
+              "kw": "outcomes",
+              "def": "results of an action or change"
+            }
+          ]
+        },
+        {
+          "text": "And so that school board meeting is at 9:00 a.m. tomorrow.",
+          "keywords": [
+            {
+              "kw": "school board meeting",
+              "def": "a meeting of the group that oversees local schools"
+            },
+            {
+              "kw": "at 9:00 a.m.",
+              "def": "at nine in the morning"
+            }
+          ]
+        },
+        {
+          "text": "Plenty of parents and teachers tell me they will be there to try and sway the board one last time before that vote.",
+          "keywords": [
+            {
+              "kw": "sway the board",
+              "def": "influence the board's decision"
+            },
+            {
+              "kw": "one last time",
+              "def": "once more before the chance is gone"
+            }
+          ]
+        },
+        {
+          "text": "We'll of course be there and bring you the latest.",
+          "keywords": [
+            {
+              "kw": "of course",
+              "def": "as you would expect"
+            },
+            {
+              "kw": "the latest",
+              "def": "the most recent news"
+            }
+          ]
+        },
+        {
+          "text": "Bri, thank you for that live report.",
+          "keywords": [
+            {
+              "kw": "thank you for",
+              "def": "a way to express appreciation for something"
+            },
+            {
+              "kw": "live report",
+              "def": "a news update broadcast as it happens"
+            }
+          ]
+        }
+      ],
+      "vocab": [
+        {
+          "word": "immigration",
+          "pos": "n.",
+          "def": "moving to another country to live there"
+        },
+        {
+          "word": "commitment",
+          "pos": "n.",
+          "def": "a firm promise to do something"
+        },
+        {
+          "word": "ensure",
+          "pos": "v.",
+          "def": "to make certain that something happens"
+        },
+        {
+          "word": "outcome",
+          "pos": "n.",
+          "def": "the result of a decision or process"
+        },
+        {
+          "word": "align",
+          "pos": "v.",
+          "def": "to match or agree with something"
+        }
+      ],
+      "phrases": [
+        {
+          "word": "due to",
+          "def": "because of",
+          "example": "We moved due to rising rent."
+        },
+        {
+          "word": "one last time",
+          "def": "once more before something ends",
+          "example": "Can we check the figures one last time?"
+        },
+        {
+          "word": "bring you the latest",
+          "def": "give you the newest information",
+          "example": "I'll bring you the latest after the meeting."
+        }
+      ],
+      "speaking": [
+        {
+          "en": "How might rising living costs affect where families choose to live?",
+          "cn": "生活費上漲可能怎麼影響家庭選擇住在哪裡？"
+        },
+        {
+          "en": "What does a better learning experience mean to you? Give one example.",
+          "cn": "對你而言，怎樣算是更好的學習體驗？請舉一個例子。"
+        },
+        {
+          "en": "Six months after a move, how would you check whether students were doing better?",
+          "cn": "轉學半年後，你會怎麼確認學生的情況有沒有改善？"
+        },
+        {
+          "en": "What single promise would you ask the board to put in writing before the vote?",
+          "cn": "表決前，你最希望教育委員會把哪一項承諾寫下來？"
+        },
+        {
+          "en": "Looking back at the whole report, which detail most shaped your view of school closures, and why?",
+          "cn": "回顧整篇報導，哪個細節最影響你對學校停辦的看法？為什麼？"
+        }
+      ]
+    }
+  ]
+}
