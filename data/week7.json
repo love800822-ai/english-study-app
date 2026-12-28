@@ -1,761 +1,761 @@
 {
   "weekN": "7",
   "weekStart": "2026-12-28",
-  "articleEn": "Falling Enrollment and School Closures in the US",
-  "articleCn": "生源減少、學校關停：美國教育系統面臨新挑戰",
+  "articleEn": "Seven Ways to Stop Making Life Harder Than It Needs to Be",
+  "articleCn": "生活不易，請別再讓自己那麼累",
   "days": [
     {
       "day": 1,
-      "topic_en": "Ten Schools Face a Vote",
-      "topic_cn": "十所學校可能停辦，家長如何發聲？",
+      "topic_en": "Why Good Enough Feels Hard",
+      "topic_cn": "明明做得夠好了，為什麼還是覺得累？",
       "sentences": [
         {
-          "text": "It is the final push for some Broward County parents, teachers, and students fighting to keep their schools from closing.",
+          "text": "Maybe it isn't only your circumstances.",
           "keywords": [
             {
-              "kw": "final push",
-              "def": "one last effort to achieve a goal"
+              "kw": "circumstances",
+              "def": "the conditions that shape your life"
             },
             {
-              "kw": "keep something from closing",
-              "def": "prevent a place from shutting down"
+              "kw": "isn't only",
+              "def": "suggests there may be another cause"
             }
           ]
         },
         {
-          "text": "The Broward County School Board is set to vote tomorrow on whether 10 schools in the district will have to close due to underenrollment.",
+          "text": "Maybe some of that weight is something we pick up ourselves without noticing and carry around every day.",
           "keywords": [
             {
-              "kw": "be set to",
-              "def": "be scheduled to do something"
+              "kw": "weight",
+              "def": "emotional pressure or worry"
             },
             {
-              "kw": "underenrollment",
-              "def": "having fewer students than planned"
+              "kw": "pick up",
+              "def": "take on without planning to"
             }
           ]
         },
         {
-          "text": "CBS News Miami's Brie Buckley is your reporter live at Oakland Park's Lloyd Estates Elementary, one of the schools on that list.",
+          "text": "Somewhere along the way, many of us learned that good enough was never enough.",
           "keywords": [
             {
-              "kw": "live",
-              "def": "being broadcast as events happen"
+              "kw": "somewhere along the way",
+              "def": "at some point in the past"
             },
             {
-              "kw": "elementary",
-              "def": "for children in their first years of school"
+              "kw": "good enough",
+              "def": "meeting the standard that is needed"
             }
           ]
         },
         {
-          "text": "But Bri, protesters hope the school board can have a change of heart, right?",
+          "text": "We delay starting because the conditions aren't ideal.",
           "keywords": [
             {
-              "kw": "protesters",
-              "def": "people who publicly oppose a decision"
+              "kw": "delay starting",
+              "def": "put off taking the first step"
             },
             {
-              "kw": "a change of heart",
-              "def": "a change in how someone feels about a decision"
+              "kw": "ideal",
+              "def": "as good as you could hope for"
             }
           ]
         },
         {
-          "text": "Yeah, and they're trying to make their voice heard tonight.",
+          "text": "Think about the email you rewrote five times or the project you didn't begin because you couldn't do it flawlessly.",
           "keywords": [
             {
-              "kw": "make their voice heard",
-              "def": "get people to listen to their views"
+              "kw": "rewrote",
+              "def": "wrote again to make changes"
             },
             {
-              "kw": "tonight",
-              "def": "during this evening"
+              "kw": "flawlessly",
+              "def": "without making a single mistake"
             }
           ]
         },
         {
-          "text": "There's a vigil that's planned to start here at 5:30.",
+          "text": "A finished imperfect thing helps you far more than a perfect thing that never leaves your head.",
           "keywords": [
             {
-              "kw": "vigil",
-              "def": "a quiet gathering to show support"
+              "kw": "imperfect",
+              "def": "having some faults"
             },
             {
-              "kw": "planned to start",
-              "def": "expected to begin at a certain time"
+              "kw": "never leaves your head",
+              "def": "remains an idea you never act on"
             }
           ]
         }
       ],
       "vocab": [
         {
-          "word": "county",
+          "word": "circumstance",
           "pos": "n.",
-          "def": "a local government area within a US state"
+          "def": "a fact or condition that affects a situation"
         },
         {
-          "word": "district",
-          "pos": "n.",
-          "def": "an area whose public schools are managed together"
+          "word": "delay",
+          "pos": "v.",
+          "def": "to put something off until later"
         },
         {
-          "word": "protester",
-          "pos": "n.",
-          "def": "someone who publicly objects to a policy or plan"
-        },
-        {
-          "word": "elementary",
+          "word": "ideal",
           "pos": "adj.",
-          "def": "relating to the first years of school"
+          "def": "exactly right for a particular purpose"
         },
         {
-          "word": "vigil",
-          "pos": "n.",
-          "def": "a quiet gathering to show support or concern"
+          "word": "flawlessly",
+          "pos": "adv.",
+          "def": "without any mistakes"
+        },
+        {
+          "word": "imperfect",
+          "pos": "adj.",
+          "def": "good in some ways but still having faults"
         }
       ],
       "phrases": [
         {
-          "word": "be set to",
-          "def": "be expected to do something",
-          "example": "Our library is set to reopen in March."
+          "word": "carry something around",
+          "def": "keep feeling the weight of a worry",
+          "example": "I carried that comment around with me all weekend."
         },
         {
-          "word": "have a change of heart",
-          "def": "change your mind about a decision",
-          "example": "I had a change of heart and decided to stay."
+          "word": "somewhere along the way",
+          "def": "at a point you cannot name exactly",
+          "example": "Somewhere along the way, cooking became a chore."
         },
         {
-          "word": "make your voice heard",
-          "def": "get others to listen to your opinion",
-          "example": "I joined the meeting to make my voice heard."
+          "word": "good enough",
+          "def": "acceptable for what you need",
+          "example": "This draft is good enough to share with the team."
         }
       ],
       "speaking": [
         {
-          "en": "What place from your childhood would you fight to keep open? Why?",
-          "cn": "你會想盡力留下童年時的哪個地方？為什麼？"
+          "en": "What can leave you tired even on a day when nothing goes wrong?",
+          "cn": "即使一整天都很順利，什麼事還是會讓你覺得累？"
         },
         {
-          "en": "What would you miss most if your old school closed?",
-          "cn": "如果母校停辦，你最捨不得什麼？"
+          "en": "Tell me about a message you kept rewriting. What were you worried about?",
+          "cn": "說說一則你改了又改的訊息。你當時在擔心什麼？"
         },
         {
-          "en": "When did you last have a change of heart? What changed your mind?",
-          "cn": "你上次改變心意是什麼時候？什麼讓你改變想法？"
+          "en": "Whose standards do you have in mind when you judge your own work?",
+          "cn": "你評價自己的工作成果時，心裡想的是誰的標準？"
         },
         {
-          "en": "How would you get busy parents to join a school meeting?",
-          "cn": "你會怎麼邀請忙碌的家長參加學校會議？"
+          "en": "When is it worth checking every detail, and when is a quick review enough?",
+          "cn": "什麼時候值得逐一檢查細節？什麼時候快速看過就夠了？"
         },
         {
-          "en": "You have twenty seconds to speak before the vote. What would you say?",
-          "cn": "表決前你有二十秒發言，你會說什麼？"
+          "en": "What could you finish today if you let the first version be imperfect?",
+          "cn": "如果允許第一版有些瑕疵，今天你能完成什麼？"
         }
       ]
     },
     {
       "day": 2,
-      "topic_en": "What Can Change in 30 Days?",
-      "topic_cn": "法院暫緩一校的決策，三十天能做什麼？",
+      "topic_en": "Replaying a Conversation — What Can I Change?",
+      "topic_cn": "反覆回想一段對話，我還能改變什麼？",
       "sentences": [
         {
-          "text": "I'm going to step out of the way.",
+          "text": "Number two, stop replaying conversations that already ended.",
           "keywords": [
             {
-              "kw": "step out of the way",
-              "def": "move aside so others can see"
+              "kw": "replaying",
+              "def": "going over an event again in your mind"
             },
             {
-              "kw": "I'm going to",
-              "def": "introduces an action you plan to take"
+              "kw": "already ended",
+              "def": "finished before now"
             }
           ]
         },
         {
-          "text": "You can see they're setting up for it right now.",
+          "text": "Most people are too busy worrying about how they came across to analyze you.",
           "keywords": [
             {
-              "kw": "setting up",
-              "def": "getting a place ready for an event"
+              "kw": "come across",
+              "def": "seem to someone else"
             },
             {
-              "kw": "right now",
-              "def": "at this moment"
+              "kw": "analyze",
+              "def": "examine something closely"
             }
           ]
         },
         {
-          "text": "And actually, a city of Oakland Park spokesperson just came up to me and told me that the city filed an emergency motion to prevent the school board from shutting it down.",
+          "text": "You can't rewrite the past, but you can stop paying rent in it.",
           "keywords": [
             {
-              "kw": "spokesperson",
-              "def": "someone who speaks for an organization"
+              "kw": "rewrite the past",
+              "def": "change what has already happened"
             },
             {
-              "kw": "file an emergency motion",
-              "def": "formally ask a court to act quickly"
+              "kw": "paying rent in it",
+              "def": "a metaphor for spending energy living in the past"
             }
           ]
         },
         {
-          "text": "They tell me that a judge granted that injunction, meaning the school board cannot take action on Lloyd Estates for 30 days.",
+          "text": "We exhaust ourselves pushing against walls that were never ours to move.",
           "keywords": [
             {
-              "kw": "granted that injunction",
-              "def": "approved a court order blocking an action"
+              "kw": "exhaust ourselves",
+              "def": "use up all our energy"
             },
             {
-              "kw": "take action",
-              "def": "do something about a situation"
+              "kw": "pushing against walls",
+              "def": "trying to change things beyond our control"
             }
           ]
         },
         {
-          "text": "Now, that's just one of the 10 schools as other communities are pushing back as well.",
+          "text": "Try sorting your worry into two piles, what I can influence and what I can't.",
           "keywords": [
             {
-              "kw": "one of the 10",
-              "def": "a single school in the group of ten"
+              "kw": "sort into two piles",
+              "def": "divide things into two groups"
             },
             {
-              "kw": "pushing back",
-              "def": "actively opposing a plan"
+              "kw": "influence",
+              "def": "affect how something turns out"
             }
           ]
         },
         {
-          "text": "Teachers, parents, and students have been fighting the proposed closure.",
+          "text": "For the second, the work is learning to loosen your grip.",
           "keywords": [
             {
-              "kw": "have been fighting",
-              "def": "started resisting earlier and are still resisting"
+              "kw": "the second",
+              "def": "the group of things you cannot influence"
             },
             {
-              "kw": "proposed closure",
-              "def": "a plan to shut a place down"
+              "kw": "loosen your grip",
+              "def": "stop trying to control something so tightly"
             }
           ]
         }
       ],
       "vocab": [
         {
-          "word": "spokesperson",
-          "pos": "n.",
-          "def": "a person who speaks publicly for a group"
-        },
-        {
-          "word": "motion",
-          "pos": "n.",
-          "def": "a formal request for a court decision"
-        },
-        {
-          "word": "grant",
+          "word": "replay",
           "pos": "v.",
-          "def": "to officially approve a request"
+          "def": "to run through an event again in your mind"
         },
         {
-          "word": "closure",
-          "pos": "n.",
-          "def": "the act of shutting a school or business"
+          "word": "analyze",
+          "pos": "v.",
+          "def": "to study something carefully to understand it"
         },
         {
-          "word": "injunction",
+          "word": "exhaust",
+          "pos": "v.",
+          "def": "to use up someone's physical or mental energy"
+        },
+        {
+          "word": "influence",
+          "pos": "v.",
+          "def": "to affect a decision or result"
+        },
+        {
+          "word": "grip",
           "pos": "n.",
-          "def": "a court order requiring someone to do or stop doing something"
+          "def": "a firm hold on something"
         }
       ],
       "phrases": [
         {
-          "word": "step out of the way",
-          "def": "move aside",
-          "example": "I stepped out of the way so the kids could see."
+          "word": "come across as",
+          "def": "give someone a particular impression",
+          "example": "I hope I didn't come across as impatient."
         },
         {
-          "word": "take action on",
-          "def": "do something about a specific issue",
-          "example": "We need to take action on the noise complaints."
+          "word": "sort something into groups",
+          "def": "organize things by what they have in common",
+          "example": "I sorted my tasks into two groups before lunch."
         },
         {
-          "word": "push back against",
-          "def": "challenge a decision or idea",
-          "example": "We pushed back against the new schedule."
+          "word": "loosen your grip on",
+          "def": "let yourself have less control over something",
+          "example": "I'm trying to loosen my grip on every detail."
         }
       ],
       "speaking": [
         {
-          "en": "How would you explain the judge's decision to a worried parent in one sentence?",
-          "cn": "你會怎麼用一句話向焦慮的家長解釋法官的決定？"
+          "en": "Which part of a conversation do you tend to replay afterward?",
+          "cn": "聊天結束後，你最常在腦中重播哪個部分？"
         },
         {
-          "en": "Why might a family at another school still be worried?",
-          "cn": "為什麼其他學校的家庭可能還是很擔心？"
+          "en": "Tell me about a time you came across differently than you intended.",
+          "cn": "說說一次別人對你的印象和你原本想表達的意思有落差的經驗。"
         },
         {
-          "en": "If you had thirty days to make a case for your school, where would you start?",
-          "cn": "如果有三十天能替學校爭取機會，你會從哪裡開始？"
+          "en": "How do you decide whether to send a follow-up message or let it go?",
+          "cn": "你怎麼決定要再傳訊息解釋，還是就讓它過去？"
         },
         {
-          "en": "Tell me about a time you pushed back against a decision. What happened?",
-          "cn": "分享一次你反對某項決定的經驗。後來怎麼了？"
+          "en": "Think of a late reply that bothers you. Which part can you influence?",
+          "cn": "想想一次讓你在意的遲來回覆。有哪些部分是你能影響的？"
         },
         {
-          "en": "What would you ask the city spokesperson that the report didn't answer?",
-          "cn": "報導裡有什麼沒說清楚的地方，是你想問市府發言人的？"
+          "en": "If you stopped worrying about the other person's reaction, what would you do next?",
+          "cn": "如果先放下對方會怎麼反應的擔心，你下一步會做什麼？"
         }
       ]
     },
     {
       "day": 3,
-      "topic_en": "Another Move for One Family",
-      "topic_cn": "一年內可能轉學兩次，孩子的支持怎麼接續？",
+      "topic_en": "Saying No Without Hurting a Friendship",
+      "topic_cn": "怎麼拒絕朋友，又不傷感情？",
       "sentences": [
         {
-          "text": "So, this will be the second move for my son within one year period.",
+          "text": "Number four, stop saying yes when you mean no.",
           "keywords": [
             {
-              "kw": "second move",
-              "def": "another change of school"
+              "kw": "saying yes",
+              "def": "agreeing to a request"
             },
             {
-              "kw": "within",
-              "def": "before a period of time ends"
+              "kw": "mean no",
+              "def": "actually want to refuse"
             }
           ]
         },
         {
-          "text": "Ricardo Gutierrez's son Davided is a student at Dolphin Bay Elementary.",
+          "text": "Maybe you agreed to the favor, the event, the extra task because you didn't want to disappoint anyone.",
           "keywords": [
             {
-              "kw": "a student at",
-              "def": "someone who attends a particular school"
+              "kw": "favor",
+              "def": "something helpful you do for someone"
             },
             {
-              "kw": "Elementary",
-              "def": "short for elementary school in a school name"
+              "kw": "disappoint",
+              "def": "fail to meet someone's hopes"
             }
           ]
         },
         {
-          "text": "He's facing another move next year.",
+          "text": "Then you resent it and you're exhausted and you're still pretending you're fine.",
           "keywords": [
             {
-              "kw": "facing",
-              "def": "having to deal with something ahead"
+              "kw": "resent",
+              "def": "feel upset because something seems unfair"
             },
             {
-              "kw": "another move",
-              "def": "one more change of schools"
+              "kw": "pretending",
+              "def": "acting as if something were true"
             }
           ]
         },
         {
-          "text": "Not only that, my son's autistic, right?",
+          "text": "Saying no kindly is a skill and it protects your relationships rather than harming them.",
           "keywords": [
             {
-              "kw": "not only that",
-              "def": "introduces an additional concern"
+              "kw": "kindly",
+              "def": "in a considerate way"
             },
             {
-              "kw": "autistic",
-              "def": "on the autism spectrum"
+              "kw": "rather than",
+              "def": "instead of"
             }
           ]
         },
         {
-          "text": "And he was in an autism program over there.",
+          "text": "Try I can't take that on right now, but thank you for thinking of me.",
           "keywords": [
             {
-              "kw": "autism program",
-              "def": "a program designed to support autistic students"
+              "kw": "take that on",
+              "def": "accept responsibility for that task"
             },
             {
-              "kw": "over there",
-              "def": "at the place mentioned earlier"
+              "kw": "thinking of me",
+              "def": "considering me for the opportunity"
             }
           ]
         },
         {
-          "text": "And then now I have to look for another school within the district that's going to have a program for him as well.",
+          "text": "Every no to something that drains you is a yes to your own time, your health, and the people who matter most.",
           "keywords": [
             {
-              "kw": "look for",
-              "def": "try to find"
+              "kw": "drains you",
+              "def": "leaves you with little energy"
             },
             {
-              "kw": "within the district",
-              "def": "inside the area served by the school system"
+              "kw": "matter most",
+              "def": "are the most important to you"
             }
           ]
         }
       ],
       "vocab": [
         {
-          "word": "autistic",
-          "pos": "adj.",
-          "def": "on the autism spectrum"
-        },
-        {
-          "word": "autism",
+          "word": "favor",
           "pos": "n.",
-          "def": "a developmental difference that can affect communication and sensory experiences"
+          "def": "something you do to help someone"
         },
         {
-          "word": "within",
-          "pos": "prep.",
-          "def": "before a period ends or inside an area"
-        },
-        {
-          "word": "face",
+          "word": "disappoint",
           "pos": "v.",
-          "def": "to have to deal with a difficult situation"
+          "def": "to leave someone unhappy by failing to meet their hopes"
         },
         {
-          "word": "program",
-          "pos": "n.",
-          "def": "a set of classes or services designed for a specific need"
+          "word": "resent",
+          "pos": "v.",
+          "def": "to feel angry about something you see as unfair"
+        },
+        {
+          "word": "pretend",
+          "pos": "v.",
+          "def": "to act as if something is true when it is not"
+        },
+        {
+          "word": "drain",
+          "pos": "v.",
+          "def": "to leave someone feeling tired and empty"
         }
       ],
       "phrases": [
         {
-          "word": "face another move",
-          "def": "have to prepare to move again",
-          "example": "We just unpacked, and now we face another move."
+          "word": "say yes to something",
+          "def": "agree to do something",
+          "example": "I said yes to the extra shift before I checked my calendar."
         },
         {
-          "word": "not only that",
-          "def": "add a further point",
-          "example": "The bus is slow. Not only that, it stops running at six."
+          "word": "take something on",
+          "def": "accept a new task or responsibility",
+          "example": "I can't take on another project this month."
         },
         {
-          "word": "look for",
-          "def": "try to find",
-          "example": "I'm looking for a class close to home."
+          "word": "thank you for thinking of me",
+          "def": "show appreciation for an invitation or offer",
+          "example": "I can't make it on Friday, but thank you for thinking of me."
         }
       ],
       "speaking": [
         {
-          "en": "What helped you settle in the last time you joined a new group?",
-          "cn": "上次加入新團體時，什麼幫助你融入？"
+          "en": "What kind of favor is hardest for you to turn down? Why?",
+          "cn": "哪一種忙最讓你難以拒絕？為什麼？"
         },
         {
-          "en": "Which part of changing schools twice might be hardest for a child? Why?",
-          "cn": "你覺得轉學兩次，對孩子來說哪個部分最難？為什麼？"
+          "en": "When did you last say yes and regret it later? What happened?",
+          "cn": "你上次答應了卻後悔是什麼時候？發生了什麼事？"
         },
         {
-          "en": "What would you ask a new school about its support program?",
-          "cn": "你會問新學校哪些關於支持課程的問題？"
+          "en": "How can you tell when a commitment is starting to drain you?",
+          "cn": "你怎麼察覺一件答應要做的事開始消耗你的精力？"
         },
         {
-          "en": "How could the two teachers work together before the child's first day?",
-          "cn": "孩子到新學校報到前，兩校老師可以如何合作？"
+          "en": "A friend asks you to help them move on your only day off. How would you say no kindly?",
+          "cn": "朋友請你在唯一的休假日幫忙搬家。你會怎麼婉拒？"
         },
         {
-          "en": "Imagine the father is your friend. What specific help could you offer this week?",
-          "cn": "假設這位爸爸是你的朋友，這週你能提供什麼具體幫忙？"
+          "en": "What would you like to make time for the next time you turn something down?",
+          "cn": "下次拒絕一件事時，你想把空出來的時間留給什麼？"
         }
       ]
     },
     {
       "day": 4,
-      "topic_en": "Would You Send a Six-Year-Old There?",
-      "topic_cn": "六歲孩子到國中校園上課，家長擔心什麼？",
+      "topic_en": "The Part You Never See Online",
+      "topic_cn": "別人的精彩貼文裡，少了哪些過程？",
       "sentences": [
         {
-          "text": "This is an amazing school, and it doesn't deserve to shut.",
+          "text": "Number five, stop comparing your behind the scenes to everyone else's highlight reel.",
           "keywords": [
             {
-              "kw": "deserve",
-              "def": "be worthy of a particular treatment"
+              "kw": "behind the scenes",
+              "def": "the private parts of life people rarely show"
             },
             {
-              "kw": "shut",
-              "def": "close permanently"
+              "kw": "highlight reel",
+              "def": "a selection of someone's best moments"
             }
           ]
         },
         {
-          "text": "District officials say students at Dolphin Bay could move to Glades Middle School, which would be converted to K through 8.",
+          "text": "Someone else's promotion, wedding, or glow up looks effortless because you only see the finished frame.",
           "keywords": [
             {
-              "kw": "district officials",
-              "def": "people in charge of the local school system"
+              "kw": "promotion",
+              "def": "a move to a higher position at work"
             },
             {
-              "kw": "K through 8",
-              "def": "kindergarten through eighth grade"
+              "kw": "effortless",
+              "def": "seeming to require no hard work"
             }
           ]
         },
         {
-          "text": "So, how are you going to tell me to put my six-year-old in a middle school environment?",
+          "text": "You don't see the doubt, the debt, or the nights they cried in the bathroom.",
           "keywords": [
             {
-              "kw": "six-year-old",
-              "def": "a child who is six years old"
+              "kw": "doubt",
+              "def": "a feeling of uncertainty"
             },
             {
-              "kw": "environment",
-              "def": "the surroundings in which someone lives or learns"
+              "kw": "debt",
+              "def": "money someone owes"
             }
           ]
         },
         {
-          "text": "That's just inappropriate, and that is just not okay.",
+          "text": "There is no single timeline.",
           "keywords": [
             {
-              "kw": "inappropriate",
-              "def": "unsuitable for the situation"
+              "kw": "single",
+              "def": "one shared by everyone"
             },
             {
-              "kw": "just not okay",
-              "def": "a strong way to say something is unacceptable"
+              "kw": "timeline",
+              "def": "a schedule for when things happen"
             }
           ]
         },
         {
-          "text": "Other schools on the list include Silver Lakes Elementary, Hollywood Park Elementary, Forest Glenn Middle, and William Dandy Middle.",
+          "text": "Some people bloom early, some later, and many in ways nobody posts about.",
           "keywords": [
             {
-              "kw": "on the list",
-              "def": "among the schools being considered"
+              "kw": "bloom",
+              "def": "grow into your abilities or find success"
             },
             {
-              "kw": "include",
-              "def": "have as part of a group"
+              "kw": "post about",
+              "def": "share information about something online"
             }
           ]
         },
         {
-          "text": "Superintendent Howard Hepern says there are 60,000 open seats as the district faces underenrollment.",
+          "text": "Measure yourself against who you were last year.",
           "keywords": [
             {
-              "kw": "open seats",
-              "def": "available places for students"
+              "kw": "measure yourself against",
+              "def": "compare your progress with a reference point"
             },
             {
-              "kw": "faces underenrollment",
-              "def": "has fewer students than planned"
+              "kw": "who you were",
+              "def": "what you were like in the past"
             }
           ]
         }
       ],
       "vocab": [
         {
-          "word": "deserve",
-          "pos": "v.",
-          "def": "to be worthy of something"
-        },
-        {
-          "word": "official",
+          "word": "promotion",
           "pos": "n.",
-          "def": "someone with authority in an organization"
+          "def": "a move to a higher position at work"
         },
         {
-          "word": "convert",
-          "pos": "v.",
-          "def": "to change something so it can serve a different purpose"
-        },
-        {
-          "word": "inappropriate",
+          "word": "effortless",
           "pos": "adj.",
-          "def": "unsuitable for a particular person or situation"
+          "def": "appearing to take very little effort"
         },
         {
-          "word": "underenrollment",
+          "word": "debt",
           "pos": "n.",
-          "def": "a situation in which a school has fewer students than planned"
+          "def": "money that must be paid back"
+        },
+        {
+          "word": "timeline",
+          "pos": "n.",
+          "def": "the order and timing of events"
+        },
+        {
+          "word": "bloom",
+          "pos": "v.",
+          "def": "to develop and begin to do well"
         }
       ],
       "phrases": [
         {
-          "word": "be converted to",
-          "def": "be changed to serve a new purpose",
-          "example": "The old gym was converted to a library."
+          "word": "behind the scenes",
+          "def": "out of public view",
+          "example": "A lot of planning went on behind the scenes."
         },
         {
-          "word": "on the list",
-          "def": "included among the options",
-          "example": "Is my old school on the list?"
+          "word": "highlight reel",
+          "def": "a collection of the best moments",
+          "example": "My vacation photos are just the highlight reel."
         },
         {
-          "word": "open seats",
-          "def": "places still available",
-          "example": "There are two open seats in the morning class."
+          "word": "measure yourself against",
+          "def": "judge your progress by comparing it with someone else's",
+          "example": "I used to measure myself against my older sister."
         }
       ],
       "speaking": [
         {
-          "en": "What would you notice first on a tour of a school for a six-year-old?",
-          "cn": "替六歲孩子參觀學校時，你會先留意什麼？"
+          "en": "What kind of post makes you feel you're falling behind?",
+          "cn": "哪一類貼文會讓你覺得自己落後了？"
         },
         {
-          "en": "How might younger children benefit from having older students nearby?",
-          "cn": "年紀小的孩子和大孩子在同一個校園，可能有什麼好處？"
+          "en": "What looked effortless in a photo you shared but took a lot of work?",
+          "cn": "你分享過的照片裡，哪件事看起來輕鬆，其實費了不少功夫？"
         },
         {
-          "en": "Which spaces should different age groups share, and which should they use separately?",
-          "cn": "哪些空間適合不同年齡的孩子共用？哪些應該分開？"
+          "en": "When has someone else's success motivated you? What made that comparison helpful?",
+          "cn": "別人的成功曾在什麼時候激勵你？那次比較為什麼有幫助？"
         },
         {
-          "en": "The district has 60,000 open seats. What else would you want to know before choosing a school to close?",
-          "cn": "學區有六萬個空缺。決定停辦哪間學校前，你還想知道什麼？"
+          "en": "Which goal would you give yourself more time to reach, and why?",
+          "cn": "你想多給自己一些時間去達成哪個目標？為什麼？"
         },
         {
-          "en": "What would a principal need to show you to win your trust?",
-          "cn": "校長要讓你看到什麼，你才會放心？"
+          "en": "What can you do in English today that felt difficult a year ago?",
+          "cn": "一年前覺得困難的英文任務，現在你能做到哪一件了？"
         }
       ]
     },
     {
       "day": 5,
-      "topic_en": "Before the Vote — What Counts as Better?",
-      "topic_cn": "表決前的承諾，怎麼算學得更好？",
+      "topic_en": "Asking for Help — What Would You Tell a Friend?",
+      "topic_cn": "開口求助時，試著像對朋友一樣對自己說話",
       "sentences": [
         {
-          "text": "He says that's due to affordability, lower birth rates, and immigration.",
+          "text": "We carry stress, money worries, and heartbreak quietly because we don't want to be a burden.",
           "keywords": [
             {
-              "kw": "affordability",
-              "def": "whether people can pay for what they need"
+              "kw": "heartbreak",
+              "def": "deep sadness after a loss"
             },
             {
-              "kw": "birth rates",
-              "def": "numbers of births relative to population size"
+              "kw": "a burden",
+              "def": "someone or something that makes life harder for others"
             }
           ]
         },
         {
-          "text": "Our commitment is to ensure that students transitioning to a new school will have better learning opportunities, better outcomes, be better experiences that align to their interest.",
+          "text": "Asking for help is not weakness.",
           "keywords": [
             {
-              "kw": "commitment",
-              "def": "a firm promise"
+              "kw": "asking for help",
+              "def": "telling someone you need support"
             },
             {
-              "kw": "outcomes",
-              "def": "results of an action or change"
+              "kw": "weakness",
+              "def": "a lack of strength"
             }
           ]
         },
         {
-          "text": "And so that school board meeting is at 9:00 a.m. tomorrow.",
+          "text": "Most people feel honored when you trust them with something real.",
           "keywords": [
             {
-              "kw": "school board meeting",
-              "def": "a meeting of the group that oversees local schools"
+              "kw": "feel honored",
+              "def": "feel valued because someone chose you"
             },
             {
-              "kw": "at 9:00 a.m.",
-              "def": "at nine in the morning"
+              "kw": "trust someone with",
+              "def": "feel safe sharing something private with someone"
             }
           ]
         },
         {
-          "text": "Plenty of parents and teachers tell me they will be there to try and sway the board one last time before that vote.",
+          "text": "Pick one person this week and say, hey, I've been struggling a bit.",
           "keywords": [
             {
-              "kw": "sway the board",
-              "def": "influence the board's decision"
+              "kw": "pick one person",
+              "def": "choose someone to talk to"
             },
             {
-              "kw": "one last time",
-              "def": "once more before the chance is gone"
+              "kw": "struggling a bit",
+              "def": "having a difficult time"
             }
           ]
         },
         {
-          "text": "We'll of course be there and bring you the latest.",
+          "text": "Number seven, stop being so hard on yourself.",
           "keywords": [
             {
-              "kw": "of course",
-              "def": "as you would expect"
+              "kw": "stop being so hard on yourself",
+              "def": "judge yourself less harshly"
             },
             {
-              "kw": "the latest",
-              "def": "the most recent news"
+              "kw": "number seven",
+              "def": "the final suggestion in this talk"
             }
           ]
         },
         {
-          "text": "Bri, thank you for that live report.",
+          "text": "Would you speak that way to a friend?",
           "keywords": [
             {
-              "kw": "thank you for",
-              "def": "a way to express appreciation for something"
+              "kw": "that way",
+              "def": "in the same tone you use with yourself"
             },
             {
-              "kw": "live report",
-              "def": "a news update broadcast as it happens"
+              "kw": "would you",
+              "def": "asks you to imagine what you might do"
             }
           ]
         }
       ],
       "vocab": [
         {
-          "word": "immigration",
+          "word": "heartbreak",
           "pos": "n.",
-          "def": "moving to another country to live there"
+          "def": "deep sadness after losing someone or something important"
         },
         {
-          "word": "commitment",
+          "word": "burden",
           "pos": "n.",
-          "def": "a firm promise to do something"
+          "def": "a responsibility or worry that feels hard to carry"
         },
         {
-          "word": "ensure",
+          "word": "weakness",
+          "pos": "n.",
+          "def": "a lack of strength or a quality seen as a fault"
+        },
+        {
+          "word": "honored",
+          "pos": "adj.",
+          "def": "feeling proud or grateful to be trusted or chosen"
+        },
+        {
+          "word": "struggle",
           "pos": "v.",
-          "def": "to make certain that something happens"
-        },
-        {
-          "word": "outcome",
-          "pos": "n.",
-          "def": "the result of a decision or process"
-        },
-        {
-          "word": "align",
-          "pos": "v.",
-          "def": "to match or agree with something"
+          "def": "to have difficulty dealing with something"
         }
       ],
       "phrases": [
         {
-          "word": "due to",
-          "def": "because of",
-          "example": "We moved due to rising rent."
+          "word": "be a burden",
+          "def": "make someone else's life harder",
+          "example": "I wanted a ride home, but I didn't want to be a burden."
         },
         {
-          "word": "one last time",
-          "def": "once more before something ends",
-          "example": "Can we check the figures one last time?"
+          "word": "trust someone with something",
+          "def": "feel safe sharing something private",
+          "example": "I trust my sister with things I rarely say out loud."
         },
         {
-          "word": "bring you the latest",
-          "def": "give you the newest information",
-          "example": "I'll bring you the latest after the meeting."
+          "word": "be hard on yourself",
+          "def": "judge your own mistakes too harshly",
+          "example": "Don't be so hard on yourself. It's your first try."
         }
       ],
       "speaking": [
         {
-          "en": "How might rising living costs affect where families choose to live?",
-          "cn": "生活費上漲可能怎麼影響家庭選擇住在哪裡？"
+          "en": "What makes it easier for you to ask someone for help?",
+          "cn": "什麼情況下，你比較容易開口求助？"
         },
         {
-          "en": "What does a better learning experience mean to you? Give one example.",
-          "cn": "對你而言，怎樣算是更好的學習體驗？請舉一個例子。"
+          "en": "How would you tell a friend you need someone to listen without offering advice?",
+          "cn": "如果你只想有人聽你說，不需要建議，你會怎麼告訴朋友？"
         },
         {
-          "en": "Six months after a move, how would you check whether students were doing better?",
-          "cn": "轉學半年後，你會怎麼確認學生的情況有沒有改善？"
+          "en": "When has someone's trust made you feel honored? What did you do for them?",
+          "cn": "你曾因為別人的信任而感到榮幸嗎？當時你為對方做了什麼？"
         },
         {
-          "en": "What single promise would you ask the board to put in writing before the vote?",
-          "cn": "表決前，你最希望教育委員會把哪一項承諾寫下來？"
+          "en": "Imagine you missed an important deadline. What would you say to yourself, and what would you tell a friend?",
+          "cn": "假設你錯過重要期限，你會怎麼跟自己說？換成朋友，你會怎麼說？"
         },
         {
-          "en": "Looking back at the whole report, which detail most shaped your view of school closures, and why?",
-          "cn": "回顧整篇報導，哪個細節最影響你對學校停辦的看法？為什麼？"
+          "en": "Of the seven ideas in this week's article, which one would make your life easier? How will you try it this week?",
+          "cn": "本週文章的七個建議中，哪一個最能讓你過得輕鬆些？這週你會怎麼試？"
         }
       ]
     }
